@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-29T11:00:01.452Z",
+  "updatedAt": "2026-11-29T11:00:16.465Z",
   "totals": {
-    "messages": 5172,
-    "incoming": 4676,
+    "messages": 5173,
+    "incoming": 4677,
     "outgoing": 496,
-    "commands": 601
+    "commands": 602
   },
   "days": {
     "2026-11-24": {
@@ -39,10 +39,10 @@
       "commands": 116
     },
     "2026-11-29": {
-      "messages": 567,
-      "incoming": 564,
+      "messages": 568,
+      "incoming": 565,
       "outgoing": 3,
-      "commands": 91
+      "commands": 92
     }
   },
   "commands": {
@@ -102,7 +102,7 @@
     "jodoh": 41,
     "tebak": 1,
     "tebaktebakan": 1,
-    "allmenu": 7,
+    "allmenu": 8,
     "caripacar": 2,
     "infopacar": 1,
     "gacha": 2,
@@ -128,7 +128,7 @@
   "bot": {
     "status": "online",
     "startedAt": "2026-11-27T12:40:18.337Z",
-    "lastSeenAt": "2026-11-29T11:00:01.264Z"
+    "lastSeenAt": "2026-11-29T11:00:16.265Z"
   },
   "bots": [
     {
