@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-30T07:48:50.089Z",
+  "updatedAt": "2026-11-30T07:49:05.091Z",
   "totals": {
-    "messages": 6116,
-    "incoming": 5619,
+    "messages": 6117,
+    "incoming": 5620,
     "outgoing": 497,
-    "commands": 702
+    "commands": 703
   },
   "days": {
     "2026-11-24": {
@@ -45,10 +45,10 @@
       "commands": 159
     },
     "2026-11-30": {
-      "messages": 179,
-      "incoming": 178,
+      "messages": 180,
+      "incoming": 179,
       "outgoing": 1,
-      "commands": 33
+      "commands": 34
     }
   },
   "commands": {
@@ -131,7 +131,7 @@
     "allschedule": 1,
     "scanqr": 4,
     "intro": 1,
-    "menu4": 1,
+    "menu4": 2,
     "miku": 1,
     "fakeswwa": 2,
     "claude": 3,
@@ -141,7 +141,7 @@
   "bot": {
     "status": "online",
     "startedAt": "2026-11-29T22:19:41.603Z",
-    "lastSeenAt": "2026-11-30T07:48:49.882Z"
+    "lastSeenAt": "2026-11-30T07:49:04.882Z"
   },
   "bots": [
     {
