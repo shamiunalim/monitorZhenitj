@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02T11:07:03.640Z",
+  "updatedAt": "2026-12-02T11:07:18.985Z",
   "totals": {
-    "messages": 8224,
-    "incoming": 7634,
+    "messages": 8225,
+    "incoming": 7635,
     "outgoing": 590,
-    "commands": 957
+    "commands": 958
   },
   "days": {
     "2026-11-24": {
@@ -57,10 +57,10 @@
       "commands": 33
     },
     "2026-12-02": {
-      "messages": 1659,
-      "incoming": 1583,
+      "messages": 1660,
+      "incoming": 1584,
       "outgoing": 76,
-      "commands": 115
+      "commands": 116
     }
   },
   "commands": {
@@ -83,7 +83,7 @@
     "cs": 1,
     "pin2": 1,
     "pin": 1,
-    "ig": 13,
+    "ig": 14,
     "jadibot": 29,
     "antisticker": 1,
     "wm": 2,
@@ -185,7 +185,7 @@
   "bot": {
     "status": "online",
     "startedAt": "2026-12-02T08:17:00.625Z",
-    "lastSeenAt": "2026-12-02T11:07:03.438Z"
+    "lastSeenAt": "2026-12-02T11:07:18.485Z"
   },
   "bots": [
     {
