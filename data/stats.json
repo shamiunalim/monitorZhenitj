@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02T07:43:24.987Z",
+  "updatedAt": "2026-12-02T07:43:39.961Z",
   "totals": {
-    "messages": 6955,
-    "incoming": 6423,
-    "outgoing": 532,
+    "messages": 6958,
+    "incoming": 6424,
+    "outgoing": 534,
     "commands": 906
   },
   "days": {
@@ -57,9 +57,9 @@
       "commands": 33
     },
     "2026-12-02": {
-      "messages": 390,
-      "incoming": 372,
-      "outgoing": 18,
+      "messages": 393,
+      "incoming": 373,
+      "outgoing": 20,
       "commands": 64
     }
   },
@@ -180,7 +180,7 @@
   "bot": {
     "status": "online",
     "startedAt": "2026-12-02T07:40:53.745Z",
-    "lastSeenAt": "2026-12-02T07:43:24.756Z"
+    "lastSeenAt": "2026-12-02T07:43:39.757Z"
   },
   "bots": [
     {
@@ -197,16 +197,16 @@
     },
     {
       "session": "session/bot3",
-      "status": "menunggu login",
-      "number": "Belum login",
+      "status": "online",
+      "number": "6281233******",
       "username": "Belum diketahui"
     }
   ],
   "pairing": {
-    "status": "kode dibuat — cek chat owner",
+    "status": "login berhasil",
     "session": "session/bot3",
     "number": "6281233******",
-    "codePreview": "MA••••••",
+    "codePreview": null,
     "createdAt": "2026-12-02T07:43:02.640Z"
   }
 }
