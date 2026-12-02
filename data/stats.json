@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02T12:10:04.231Z",
+  "updatedAt": "2026-12-02T12:10:19.281Z",
   "totals": {
-    "messages": 8450,
-    "incoming": 7855,
+    "messages": 8454,
+    "incoming": 7859,
     "outgoing": 595,
     "commands": 961
   },
@@ -57,8 +57,8 @@
       "commands": 33
     },
     "2026-12-02": {
-      "messages": 1885,
-      "incoming": 1804,
+      "messages": 1889,
+      "incoming": 1808,
       "outgoing": 81,
       "commands": 119
     }
@@ -185,7 +185,7 @@
   "bot": {
     "status": "online",
     "startedAt": "2026-12-02T08:17:00.625Z",
-    "lastSeenAt": "2026-12-02T12:10:03.994Z"
+    "lastSeenAt": "2026-12-02T12:10:18.995Z"
   },
   "bots": [
     {
@@ -209,7 +209,7 @@
   ],
   "pairing": {
     "status": "login berhasil",
-    "session": "session/bot1",
+    "session": "session/bot2",
     "number": "6281233******",
     "codePreview": null,
     "createdAt": "2026-12-02T07:43:02.640Z"
