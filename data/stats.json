@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02T14:03:22.358Z",
+  "updatedAt": "2026-12-02T14:03:38.022Z",
   "totals": {
-    "messages": 9327,
-    "incoming": 8731,
+    "messages": 9337,
+    "incoming": 8741,
     "outgoing": 596,
-    "commands": 973
+    "commands": 974
   },
   "days": {
     "2026-11-24": {
@@ -57,10 +57,10 @@
       "commands": 33
     },
     "2026-12-02": {
-      "messages": 2762,
-      "incoming": 2680,
+      "messages": 2772,
+      "incoming": 2690,
       "outgoing": 82,
-      "commands": 131
+      "commands": 132
     }
   },
   "commands": {
@@ -79,7 +79,7 @@
     "jpm": 11,
     "kaga": 2,
     "afk": 67,
-    "brat": 265,
+    "brat": 266,
     "cs": 1,
     "pin2": 1,
     "pin": 1,
@@ -186,7 +186,7 @@
   "bot": {
     "status": "online",
     "startedAt": "2026-12-02T08:17:00.625Z",
-    "lastSeenAt": "2026-12-02T14:03:22.129Z"
+    "lastSeenAt": "2026-12-02T14:03:37.801Z"
   },
   "bots": [
     {
