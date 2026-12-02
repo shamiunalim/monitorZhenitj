@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02T08:07:10.241Z",
+  "updatedAt": "2026-12-02T08:07:25.184Z",
   "totals": {
-    "messages": 7105,
-    "incoming": 6536,
+    "messages": 7108,
+    "incoming": 6539,
     "outgoing": 569,
-    "commands": 916
+    "commands": 917
   },
   "days": {
     "2026-11-24": {
@@ -57,10 +57,10 @@
       "commands": 33
     },
     "2026-12-02": {
-      "messages": 540,
-      "incoming": 485,
+      "messages": 543,
+      "incoming": 488,
       "outgoing": 55,
-      "commands": 74
+      "commands": 75
     }
   },
   "commands": {
@@ -175,12 +175,13 @@
     "buysc": 1,
     "owner": 1,
     "setwelcome": 3,
-    "getchid": 1
+    "getchid": 1,
+    "join": 1
   },
   "bot": {
     "status": "online",
     "startedAt": "2026-12-02T07:40:53.745Z",
-    "lastSeenAt": "2026-12-02T08:07:09.973Z"
+    "lastSeenAt": "2026-12-02T08:07:24.974Z"
   },
   "bots": [
     {
