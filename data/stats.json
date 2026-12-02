@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02T08:57:32.306Z",
+  "updatedAt": "2026-12-02T08:57:47.311Z",
   "totals": {
-    "messages": 7785,
-    "incoming": 7204,
+    "messages": 7787,
+    "incoming": 7206,
     "outgoing": 581,
-    "commands": 944
+    "commands": 945
   },
   "days": {
     "2026-11-24": {
@@ -57,10 +57,10 @@
       "commands": 33
     },
     "2026-12-02": {
-      "messages": 1220,
-      "incoming": 1153,
+      "messages": 1222,
+      "incoming": 1155,
       "outgoing": 67,
-      "commands": 102
+      "commands": 103
     }
   },
   "commands": {
@@ -178,12 +178,13 @@
     "getchid": 1,
     "join": 1,
     "ss": 1,
-    "ssweb": 1
+    "ssweb": 1,
+    "bratanime": 1
   },
   "bot": {
     "status": "online",
     "startedAt": "2026-12-02T08:17:00.625Z",
-    "lastSeenAt": "2026-12-02T08:57:32.095Z"
+    "lastSeenAt": "2026-12-02T08:57:47.284Z"
   },
   "bots": [
     {
