@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02T07:40:31.323Z",
+  "updatedAt": "2026-12-02T07:40:53.977Z",
   "totals": {
     "messages": 6942,
     "incoming": 6410,
@@ -179,23 +179,10 @@
   },
   "bot": {
     "status": "online",
-    "startedAt": "2026-12-02T05:43:29.673Z",
-    "lastSeenAt": "2026-12-02T07:40:31.090Z"
+    "startedAt": "2026-12-02T07:40:53.745Z",
+    "lastSeenAt": "2026-12-02T07:40:53.745Z"
   },
-  "bots": [
-    {
-      "session": "session/bot1",
-      "status": "online",
-      "number": "6282156******",
-      "username": "hihuu"
-    },
-    {
-      "session": "session/bot2",
-      "status": "online",
-      "number": "6285188******",
-      "username": "Belum diketahui"
-    }
-  ],
+  "bots": [],
   "pairing": {
     "status": "login berhasil",
     "session": "session/bot1",
