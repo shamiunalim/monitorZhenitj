@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T05:10:23.397Z",
+  "updatedAt": "2026-12-03T05:10:30.584Z",
   "totals": {
-    "messages": 10220,
-    "incoming": 9610,
-    "outgoing": 610,
-    "commands": 996
+    "messages": 10350,
+    "incoming": 9753,
+    "outgoing": 597,
+    "commands": 1023
   },
   "days": {
     "2026-11-24": {
@@ -63,20 +63,20 @@
       "commands": 146
     },
     "2026-12-03": {
-      "messages": 232,
-      "incoming": 219,
-      "outgoing": 13,
-      "commands": 8
+      "messages": 362,
+      "incoming": 362,
+      "outgoing": 0,
+      "commands": 35
     }
   },
   "commands": {
-    "s": 75,
-    "menu": 73,
+    "s": 79,
+    "menu": 74,
     "linkgc": 10,
     "pkh": 7,
     "close": 5,
     "open": 5,
-    "bansos": 9,
+    "bansos": 8,
     "kick": 11,
     "hapus": 8,
     "h": 11,
@@ -84,13 +84,13 @@
     "iqc": 5,
     "jpm": 11,
     "kaga": 2,
-    "afk": 70,
-    "brat": 273,
+    "afk": 71,
+    "brat": 274,
     "cs": 1,
     "pin2": 1,
     "pin": 1,
     "ig": 14,
-    "jadibot": 30,
+    "jadibot": 31,
     "antisticker": 1,
     "wm": 2,
     "pingg": 1,
@@ -108,16 +108,16 @@
     "brat2": 1,
     "status": 1,
     "blacklist": 6,
-    "fb": 42,
+    "fb": 39,
     "mdf": 3,
     "tt": 21,
-    "addfile": 26,
+    "addfile": 27,
     "soundsticker": 3,
     "ssdebug": 4,
     "getmsg": 1,
     "volumeup": 2,
     "ping": 6,
-    "swgc": 8,
+    "swgc": 11,
     "backup": 3,
     "bratwar": 1,
     "cekhama": 3,
@@ -126,7 +126,7 @@
     "jodoh": 41,
     "tebak": 1,
     "tebaktebakan": 2,
-    "allmenu": 14,
+    "allmenu": 20,
     "caripacar": 3,
     "infopacar": 1,
     "gacha": 2,
@@ -145,7 +145,7 @@
     "sticker": 2,
     "hp": 1,
     "tiktok": 1,
-    "bratvid": 3,
+    "bratvid": 4,
     "allschedule": 1,
     "scanqr": 4,
     "intro": 2,
@@ -161,13 +161,13 @@
     "qris": 1,
     "sa": 5,
     "keluar": 3,
-    "welcome": 5,
+    "welcome": 6,
     "del": 5,
     "drum": 1,
     "nyerah": 1,
     "piano": 1,
-    "getpp": 1,
-    "smeme": 2,
+    "getpp": 2,
+    "smeme": 4,
     "akira": 1,
     "cekcantik": 1,
     "cekgemuk": 1,
@@ -188,20 +188,21 @@
     "bratanime": 1,
     "animbrat": 1,
     "is": 1,
-    "totalfitur": 1,
-    "tomp3": 1
+    "ytmp4": 1,
+    "setallmenu": 6,
+    "prem": 3
   },
   "bot": {
     "status": "online",
-    "startedAt": "2026-12-03T01:26:06.639Z",
-    "lastSeenAt": "2026-12-03T05:10:23.198Z"
+    "startedAt": "2026-12-02T18:36:46.876Z",
+    "lastSeenAt": "2026-12-03T05:10:30.263Z"
   },
   "bots": [
     {
       "session": "session/bot1",
       "status": "online",
-      "number": "6285188******",
-      "username": "Start Bot (.jadibot 62××)"
+      "number": "6282156******",
+      "username": "hihuu"
     },
     {
       "session": "session/bot2",
