@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T15:42:29.195Z",
+  "updatedAt": "2026-12-03T15:42:38.685Z",
   "totals": {
-    "messages": 10552,
-    "incoming": 9954,
+    "messages": 10562,
+    "incoming": 9964,
     "outgoing": 598,
-    "commands": 1051
+    "commands": 1053
   },
   "days": {
     "2026-11-24": {
@@ -63,15 +63,15 @@
       "commands": 146
     },
     "2026-12-03": {
-      "messages": 564,
-      "incoming": 563,
+      "messages": 574,
+      "incoming": 573,
       "outgoing": 1,
-      "commands": 63
+      "commands": 65
     }
   },
   "commands": {
-    "s": 82,
-    "menu": 77,
+    "s": 80,
+    "menu": 76,
     "linkgc": 10,
     "pkh": 8,
     "close": 5,
@@ -85,7 +85,7 @@
     "jpm": 11,
     "kaga": 2,
     "afk": 73,
-    "brat": 285,
+    "brat": 284,
     "cs": 1,
     "pin2": 1,
     "pin": 1,
@@ -95,14 +95,14 @@
     "wm": 2,
     "pingg": 1,
     "ping2": 4,
-    "hill": 9,
+    "hill": 11,
     "creategc": 1,
     "promote": 2,
     "claim": 1,
     "hd": 5,
     "ular-tangga": 2,
     "listbot": 6,
-    "game": 3,
+    "game": 4,
     "slot": 1,
     "listgc": 6,
     "brat2": 1,
@@ -111,7 +111,7 @@
     "fb": 39,
     "mdf": 3,
     "tt": 21,
-    "addfile": 27,
+    "addfile": 29,
     "soundsticker": 3,
     "ssdebug": 4,
     "getmsg": 1,
@@ -163,7 +163,7 @@
     "keluar": 4,
     "welcome": 6,
     "del": 5,
-    "drum": 1,
+    "drum": 2,
     "nyerah": 1,
     "piano": 1,
     "getpp": 2,
@@ -194,15 +194,15 @@
   },
   "bot": {
     "status": "online",
-    "startedAt": "2026-12-03T09:26:10.522Z",
-    "lastSeenAt": "2026-12-03T15:42:28.893Z"
+    "startedAt": "2026-12-03T15:28:22.253Z",
+    "lastSeenAt": "2026-12-03T15:42:38.454Z"
   },
   "bots": [
     {
       "session": "session/bot1",
       "status": "online",
-      "number": "6282156******",
-      "username": "hihuu"
+      "number": "6285188******",
+      "username": "Start Bot (.jadibot 62××)"
     },
     {
       "session": "session/bot2",
