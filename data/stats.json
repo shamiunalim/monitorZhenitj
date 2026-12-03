@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T18:31:20.169Z",
+  "updatedAt": "2026-12-03T18:31:30.851Z",
   "totals": {
     "messages": 10606,
     "incoming": 10008,
     "outgoing": 598,
-    "commands": 1086
+    "commands": 1056
   },
   "days": {
     "2026-11-24": {
@@ -63,14 +63,20 @@
       "commands": 146
     },
     "2026-12-03": {
-      "messages": 618,
-      "incoming": 617,
+      "messages": 614,
+      "incoming": 613,
       "outgoing": 1,
-      "commands": 98
+      "commands": 68
+    },
+    "2026-12-04": {
+      "messages": 4,
+      "incoming": 4,
+      "outgoing": 0,
+      "commands": 0
     }
   },
   "commands": {
-    "s": 87,
+    "s": 86,
     "menu": 77,
     "linkgc": 10,
     "pkh": 8,
@@ -85,7 +91,7 @@
     "jpm": 11,
     "kaga": 2,
     "afk": 73,
-    "brat": 285,
+    "brat": 286,
     "cs": 1,
     "pin2": 1,
     "pin": 1,
@@ -95,7 +101,7 @@
     "wm": 2,
     "pingg": 1,
     "ping2": 4,
-    "hill": 12,
+    "hill": 9,
     "creategc": 1,
     "promote": 2,
     "claim": 1,
@@ -111,7 +117,7 @@
     "fb": 39,
     "mdf": 3,
     "tt": 21,
-    "addfile": 34,
+    "addfile": 27,
     "soundsticker": 3,
     "ssdebug": 4,
     "getmsg": 1,
@@ -157,9 +163,9 @@
     "tourl": 2,
     "menu2": 4,
     "##": 1,
-    "cc": 12,
+    "cc": 6,
     "qris": 1,
-    "sa": 19,
+    "sa": 5,
     "keluar": 4,
     "welcome": 6,
     "del": 5,
@@ -194,15 +200,15 @@
   },
   "bot": {
     "status": "online",
-    "startedAt": "2026-12-03T15:51:48.228Z",
-    "lastSeenAt": "2026-12-03T18:31:19.915Z"
+    "startedAt": "2026-12-03T09:26:10.522Z",
+    "lastSeenAt": "2026-12-03T18:31:30.492Z"
   },
   "bots": [
     {
       "session": "session/bot1",
       "status": "online",
-      "number": "6285188******",
-      "username": "Start Bot (.jadibot 62××)"
+      "number": "6282156******",
+      "username": "hihuu"
     },
     {
       "session": "session/bot2",
