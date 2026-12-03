@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T15:31:43.947Z",
+  "updatedAt": "2026-12-03T15:31:53.775Z",
   "totals": {
-    "messages": 10546,
-    "incoming": 9948,
+    "messages": 10545,
+    "incoming": 9947,
     "outgoing": 598,
     "commands": 1047
   },
@@ -63,8 +63,8 @@
       "commands": 146
     },
     "2026-12-03": {
-      "messages": 558,
-      "incoming": 557,
+      "messages": 557,
+      "incoming": 556,
       "outgoing": 1,
       "commands": 59
     }
@@ -194,15 +194,15 @@
   },
   "bot": {
     "status": "online",
-    "startedAt": "2026-12-03T09:26:10.522Z",
-    "lastSeenAt": "2026-12-03T15:31:43.530Z"
+    "startedAt": "2026-12-03T15:28:22.253Z",
+    "lastSeenAt": "2026-12-03T15:31:53.430Z"
   },
   "bots": [
     {
       "session": "session/bot1",
       "status": "online",
-      "number": "6282156******",
-      "username": "hihuu"
+      "number": "6285188******",
+      "username": "Start Bot (.jadibot 62××)"
     },
     {
       "session": "session/bot2",
