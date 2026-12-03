@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T15:36:44.091Z",
+  "updatedAt": "2026-12-03T15:36:53.715Z",
   "totals": {
-    "messages": 10547,
-    "incoming": 9949,
+    "messages": 10552,
+    "incoming": 9954,
     "outgoing": 598,
-    "commands": 1047
+    "commands": 1050
   },
   "days": {
     "2026-11-24": {
@@ -63,10 +63,10 @@
       "commands": 146
     },
     "2026-12-03": {
-      "messages": 559,
-      "incoming": 558,
+      "messages": 564,
+      "incoming": 563,
       "outgoing": 1,
-      "commands": 59
+      "commands": 62
     }
   },
   "commands": {
@@ -95,14 +95,14 @@
     "wm": 2,
     "pingg": 1,
     "ping2": 4,
-    "hill": 9,
+    "hill": 10,
     "creategc": 1,
     "promote": 2,
     "claim": 1,
     "hd": 5,
     "ular-tangga": 2,
     "listbot": 6,
-    "game": 3,
+    "game": 4,
     "slot": 1,
     "listgc": 6,
     "brat2": 1,
@@ -111,7 +111,7 @@
     "fb": 39,
     "mdf": 3,
     "tt": 21,
-    "addfile": 27,
+    "addfile": 28,
     "soundsticker": 3,
     "ssdebug": 4,
     "getmsg": 1,
@@ -194,15 +194,15 @@
   },
   "bot": {
     "status": "online",
-    "startedAt": "2026-12-03T09:26:10.522Z",
-    "lastSeenAt": "2026-12-03T15:36:43.885Z"
+    "startedAt": "2026-12-03T15:28:22.253Z",
+    "lastSeenAt": "2026-12-03T15:36:53.445Z"
   },
   "bots": [
     {
       "session": "session/bot1",
       "status": "online",
-      "number": "6282156******",
-      "username": "hihuu"
+      "number": "6285188******",
+      "username": "Start Bot (.jadibot 62××)"
     },
     {
       "session": "session/bot2",
