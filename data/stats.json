@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T03:10:53.116Z",
+  "updatedAt": "2026-12-03T03:11:05.622Z",
   "totals": {
-    "messages": 10118,
-    "incoming": 9508,
-    "outgoing": 610,
-    "commands": 992
+    "messages": 10071,
+    "incoming": 9474,
+    "outgoing": 597,
+    "commands": 996
   },
   "days": {
     "2026-11-24": {
@@ -63,10 +63,10 @@
       "commands": 146
     },
     "2026-12-03": {
-      "messages": 130,
-      "incoming": 117,
-      "outgoing": 13,
-      "commands": 4
+      "messages": 83,
+      "incoming": 83,
+      "outgoing": 0,
+      "commands": 8
     }
   },
   "commands": {
@@ -84,7 +84,7 @@
     "iqc": 5,
     "jpm": 11,
     "kaga": 2,
-    "afk": 70,
+    "afk": 71,
     "brat": 273,
     "cs": 1,
     "pin2": 1,
@@ -111,13 +111,13 @@
     "fb": 39,
     "mdf": 3,
     "tt": 21,
-    "addfile": 26,
+    "addfile": 27,
     "soundsticker": 3,
     "ssdebug": 4,
     "getmsg": 1,
     "volumeup": 2,
     "ping": 6,
-    "swgc": 8,
+    "swgc": 11,
     "backup": 3,
     "bratwar": 1,
     "cekhama": 3,
@@ -188,20 +188,19 @@
     "bratanime": 1,
     "animbrat": 1,
     "is": 1,
-    "totalfitur": 1,
-    "tomp3": 1
+    "ytmp4": 1
   },
   "bot": {
     "status": "online",
-    "startedAt": "2026-12-03T01:26:06.639Z",
-    "lastSeenAt": "2026-12-03T03:10:52.916Z"
+    "startedAt": "2026-12-02T18:36:46.876Z",
+    "lastSeenAt": "2026-12-03T03:11:05.432Z"
   },
   "bots": [
     {
       "session": "session/bot1",
       "status": "online",
-      "number": "6285188******",
-      "username": "Start Bot (.jadibot 62××)"
+      "number": "6282156******",
+      "username": "hihuu"
     },
     {
       "session": "session/bot2",
