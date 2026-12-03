@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T02:34:19.492Z",
+  "updatedAt": "2026-12-03T02:34:23.085Z",
   "totals": {
-    "messages": 10058,
-    "incoming": 9461,
-    "outgoing": 597,
+    "messages": 10054,
+    "incoming": 9454,
+    "outgoing": 600,
     "commands": 992
   },
   "days": {
@@ -63,9 +63,9 @@
       "commands": 146
     },
     "2026-12-03": {
-      "messages": 70,
-      "incoming": 70,
-      "outgoing": 0,
+      "messages": 66,
+      "incoming": 63,
+      "outgoing": 3,
       "commands": 4
     }
   },
@@ -84,7 +84,7 @@
     "iqc": 5,
     "jpm": 11,
     "kaga": 2,
-    "afk": 71,
+    "afk": 70,
     "brat": 273,
     "cs": 1,
     "pin2": 1,
@@ -188,19 +188,20 @@
     "bratanime": 1,
     "animbrat": 1,
     "is": 1,
-    "ytmp4": 1
+    "totalfitur": 1,
+    "tomp3": 1
   },
   "bot": {
     "status": "online",
-    "startedAt": "2026-12-02T18:36:46.876Z",
-    "lastSeenAt": "2026-12-03T02:34:19.125Z"
+    "startedAt": "2026-12-03T01:26:06.639Z",
+    "lastSeenAt": "2026-12-03T02:34:22.894Z"
   },
   "bots": [
     {
       "session": "session/bot1",
       "status": "online",
-      "number": "6282156******",
-      "username": "hihuu"
+      "number": "6285188******",
+      "username": "Start Bot (.jadibot 62××)"
     },
     {
       "session": "session/bot2",
