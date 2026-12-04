@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T10:53:15.935Z",
+  "updatedAt": "2026-12-04T10:53:16.454Z",
   "totals": {
-    "messages": 11505,
-    "incoming": 10905,
+    "messages": 11491,
+    "incoming": 10891,
     "outgoing": 600,
-    "commands": 1117
+    "commands": 1111
   },
   "days": {
     "2026-11-24": {
@@ -69,14 +69,14 @@
       "commands": 98
     },
     "2026-12-04": {
-      "messages": 899,
-      "incoming": 897,
+      "messages": 885,
+      "incoming": 883,
       "outgoing": 2,
-      "commands": 31
+      "commands": 25
     }
   },
   "commands": {
-    "s": 92,
+    "s": 91,
     "menu": 79,
     "linkgc": 10,
     "pkh": 8,
@@ -117,7 +117,7 @@
     "fb": 39,
     "mdf": 3,
     "tt": 21,
-    "addfile": 38,
+    "addfile": 37,
     "soundsticker": 3,
     "ssdebug": 4,
     "getmsg": 1,
@@ -198,29 +198,22 @@
     "setallmenu": 6,
     "prem": 3,
     "liston": 4,
-    "antidelete": 1,
-    "settype": 4
+    "antidelete": 1
   },
   "bot": {
-    "status": "online",
-    "startedAt": "2026-12-04T10:48:44.711Z",
-    "lastSeenAt": "2026-12-04T10:53:15.647Z"
+    "status": "starting",
+    "startedAt": "2026-12-04T06:39:28.394Z",
+    "lastSeenAt": "2026-12-04T10:53:16.275Z"
   },
   "bots": [
     {
       "session": "session/bot1",
-      "status": "online",
-      "number": "6282156******",
-      "username": "hihuu"
+      "status": "menunggu login",
+      "number": "Belum login",
+      "username": "Belum diketahui"
     },
     {
       "session": "session/bot2",
-      "status": "online",
-      "number": "6285188******",
-      "username": "Start Bot (.jadibot 62××)"
-    },
-    {
-      "session": "session/bot3",
       "status": "menunggu login",
       "number": "Belum login",
       "username": "Belum diketahui"
@@ -228,7 +221,7 @@
   ],
   "pairing": {
     "status": "login berhasil",
-    "session": "session/bot2",
+    "session": "session/bot1",
     "number": "6281233******",
     "codePreview": null,
     "createdAt": "2026-12-02T07:43:02.640Z"
