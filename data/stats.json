@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T12:33:31.909Z",
+  "updatedAt": "2026-12-04T12:33:46.441Z",
   "totals": {
     "messages": 11491,
     "incoming": 10891,
@@ -202,8 +202,8 @@
   },
   "bot": {
     "status": "starting",
-    "startedAt": "2026-12-04T06:39:28.394Z",
-    "lastSeenAt": "2026-12-04T12:33:31.715Z"
+    "startedAt": "2026-12-04T12:33:15.223Z",
+    "lastSeenAt": "2026-12-04T12:33:46.256Z"
   },
   "bots": [
     {
@@ -211,19 +211,13 @@
       "status": "menunggu login",
       "number": "Belum login",
       "username": "Belum diketahui"
-    },
-    {
-      "session": "session/bot2",
-      "status": "menunggu login",
-      "number": "Belum login",
-      "username": "Belum diketahui"
     }
   ],
   "pairing": {
-    "status": "login berhasil",
+    "status": "kode dibuat — cek chat owner",
     "session": "session/bot1",
-    "number": "6281233******",
-    "codePreview": null,
-    "createdAt": "2026-12-02T07:43:02.640Z"
+    "number": "6285188******",
+    "codePreview": "MA••••••",
+    "createdAt": "2026-12-04T12:33:33.062Z"
   }
 }
