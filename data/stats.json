@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T07:44:45.920Z",
+  "updatedAt": "2026-12-04T07:44:59.595Z",
   "totals": {
-    "messages": 11491,
-    "incoming": 10891,
-    "outgoing": 600,
-    "commands": 1111
+    "messages": 11524,
+    "incoming": 10915,
+    "outgoing": 609,
+    "commands": 1116
   },
   "days": {
     "2026-11-24": {
@@ -69,14 +69,14 @@
       "commands": 98
     },
     "2026-12-04": {
-      "messages": 885,
-      "incoming": 883,
-      "outgoing": 2,
-      "commands": 25
+      "messages": 918,
+      "incoming": 907,
+      "outgoing": 11,
+      "commands": 30
     }
   },
   "commands": {
-    "s": 91,
+    "s": 95,
     "menu": 79,
     "linkgc": 10,
     "pkh": 8,
@@ -96,7 +96,7 @@
     "pin2": 1,
     "pin": 1,
     "ig": 14,
-    "jadibot": 33,
+    "jadibot": 34,
     "antisticker": 1,
     "wm": 2,
     "pingg": 1,
@@ -201,19 +201,25 @@
     "antidelete": 1
   },
   "bot": {
-    "status": "starting",
-    "startedAt": "2026-12-04T06:39:28.394Z",
-    "lastSeenAt": "2026-12-04T07:44:45.637Z"
+    "status": "online",
+    "startedAt": "2026-12-04T07:33:43.341Z",
+    "lastSeenAt": "2026-12-04T07:44:59.324Z"
   },
   "bots": [
     {
       "session": "session/bot1",
-      "status": "menunggu login",
-      "number": "Belum login",
-      "username": "Belum diketahui"
+      "status": "online",
+      "number": "6282156******",
+      "username": "hihuu"
     },
     {
       "session": "session/bot2",
+      "status": "online",
+      "number": "6285188******",
+      "username": "Belum diketahui"
+    },
+    {
+      "session": "session/bot3",
       "status": "menunggu login",
       "number": "Belum login",
       "username": "Belum diketahui"
@@ -221,9 +227,9 @@
   ],
   "pairing": {
     "status": "login berhasil",
-    "session": "session/bot1",
-    "number": "6281233******",
+    "session": "session/bot2",
+    "number": "6285188******",
     "codePreview": null,
-    "createdAt": "2026-12-02T07:43:02.640Z"
+    "createdAt": "2026-12-04T07:43:01.226Z"
   }
 }
