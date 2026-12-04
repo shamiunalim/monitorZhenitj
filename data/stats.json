@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T06:53:27.823Z",
+  "updatedAt": "2026-12-04T06:53:30.785Z",
   "totals": {
-    "messages": 11566,
-    "incoming": 10956,
-    "outgoing": 610,
-    "commands": 1118
+    "messages": 11491,
+    "incoming": 10891,
+    "outgoing": 600,
+    "commands": 1111
   },
   "days": {
     "2026-11-24": {
@@ -69,14 +69,14 @@
       "commands": 98
     },
     "2026-12-04": {
-      "messages": 960,
-      "incoming": 948,
-      "outgoing": 12,
-      "commands": 32
+      "messages": 885,
+      "incoming": 883,
+      "outgoing": 2,
+      "commands": 25
     }
   },
   "commands": {
-    "s": 92,
+    "s": 91,
     "menu": 79,
     "linkgc": 10,
     "pkh": 8,
@@ -85,7 +85,7 @@
     "bansos": 9,
     "kick": 11,
     "hapus": 8,
-    "h": 12,
+    "h": 11,
     "script": 4,
     "iqc": 5,
     "jpm": 11,
@@ -96,7 +96,7 @@
     "pin2": 1,
     "pin": 1,
     "ig": 14,
-    "jadibot": 34,
+    "jadibot": 33,
     "antisticker": 1,
     "wm": 2,
     "pingg": 1,
@@ -197,33 +197,33 @@
     "ytmp4": 1,
     "setallmenu": 6,
     "prem": 3,
-    "liston": 8,
+    "liston": 4,
     "antidelete": 1
   },
   "bot": {
-    "status": "online",
-    "startedAt": "2026-12-04T06:43:41.296Z",
-    "lastSeenAt": "2026-12-04T06:53:27.650Z"
+    "status": "starting",
+    "startedAt": "2026-12-04T06:39:28.394Z",
+    "lastSeenAt": "2026-12-04T06:53:30.592Z"
   },
   "bots": [
     {
       "session": "session/bot1",
-      "status": "online",
-      "number": "6282156******",
-      "username": "hihuu"
+      "status": "menunggu login",
+      "number": "Belum login",
+      "username": "Belum diketahui"
     },
     {
       "session": "session/bot2",
-      "status": "online",
-      "number": "6285188******",
+      "status": "menunggu login",
+      "number": "Belum login",
       "username": "Belum diketahui"
     }
   ],
   "pairing": {
     "status": "login berhasil",
-    "session": "session/bot2",
-    "number": "6285188******",
+    "session": "session/bot1",
+    "number": "6281233******",
     "codePreview": null,
-    "createdAt": "2026-12-04T06:48:32.824Z"
+    "createdAt": "2026-12-02T07:43:02.640Z"
   }
 }
