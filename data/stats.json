@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T05:56:56.993Z",
+  "updatedAt": "2026-12-04T05:56:59.416Z",
   "totals": {
-    "messages": 10762,
-    "incoming": 10164,
-    "outgoing": 598,
-    "commands": 1096
+    "messages": 11349,
+    "incoming": 10749,
+    "outgoing": 600,
+    "commands": 1105
   },
   "days": {
     "2026-11-24": {
@@ -69,14 +69,14 @@
       "commands": 98
     },
     "2026-12-04": {
-      "messages": 156,
-      "incoming": 156,
-      "outgoing": 0,
-      "commands": 10
+      "messages": 743,
+      "incoming": 741,
+      "outgoing": 2,
+      "commands": 19
     }
   },
   "commands": {
-    "s": 89,
+    "s": 91,
     "menu": 77,
     "linkgc": 10,
     "pkh": 8,
@@ -91,7 +91,7 @@
     "jpm": 11,
     "kaga": 2,
     "afk": 73,
-    "brat": 286,
+    "brat": 287,
     "cs": 1,
     "pin2": 1,
     "pin": 1,
@@ -117,13 +117,13 @@
     "fb": 39,
     "mdf": 3,
     "tt": 21,
-    "addfile": 35,
+    "addfile": 37,
     "soundsticker": 3,
     "ssdebug": 4,
     "getmsg": 1,
     "volumeup": 2,
     "ping": 6,
-    "swgc": 13,
+    "swgc": 14,
     "backup": 5,
     "bratwar": 1,
     "cekhama": 3,
@@ -163,7 +163,7 @@
     "tourl": 2,
     "menu2": 4,
     "##": 1,
-    "cc": 14,
+    "cc": 15,
     "qris": 1,
     "sa": 19,
     "keluar": 4,
@@ -197,19 +197,19 @@
     "ytmp4": 1,
     "setallmenu": 6,
     "prem": 3,
-    "liston": 2
+    "liston": 4
   },
   "bot": {
     "status": "online",
-    "startedAt": "2026-12-03T19:07:05.823Z",
-    "lastSeenAt": "2026-12-04T05:56:56.800Z"
+    "startedAt": "2026-12-04T05:39:12.953Z",
+    "lastSeenAt": "2026-12-04T05:56:59.095Z"
   },
   "bots": [
     {
       "session": "session/bot1",
       "status": "online",
-      "number": "6282156******",
-      "username": "hihuu"
+      "number": "6285188******",
+      "username": "Start Bot (.jadibot 62××)"
     },
     {
       "session": "session/bot2",
