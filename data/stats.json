@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T06:31:29.482Z",
+  "updatedAt": "2026-12-04T06:31:43.050Z",
   "totals": {
-    "messages": 11491,
-    "incoming": 10891,
-    "outgoing": 600,
-    "commands": 1111
+    "messages": 10779,
+    "incoming": 10181,
+    "outgoing": 598,
+    "commands": 1097
   },
   "days": {
     "2026-11-24": {
@@ -69,15 +69,15 @@
       "commands": 98
     },
     "2026-12-04": {
-      "messages": 885,
-      "incoming": 883,
-      "outgoing": 2,
-      "commands": 25
+      "messages": 173,
+      "incoming": 173,
+      "outgoing": 0,
+      "commands": 11
     }
   },
   "commands": {
-    "s": 91,
-    "menu": 79,
+    "s": 89,
+    "menu": 77,
     "linkgc": 10,
     "pkh": 8,
     "close": 5,
@@ -90,13 +90,13 @@
     "iqc": 5,
     "jpm": 11,
     "kaga": 2,
-    "afk": 73,
-    "brat": 287,
+    "afk": 74,
+    "brat": 286,
     "cs": 1,
     "pin2": 1,
     "pin": 1,
     "ig": 14,
-    "jadibot": 33,
+    "jadibot": 32,
     "antisticker": 1,
     "wm": 2,
     "pingg": 1,
@@ -107,7 +107,7 @@
     "claim": 1,
     "hd": 5,
     "ular-tangga": 2,
-    "listbot": 7,
+    "listbot": 6,
     "game": 3,
     "slot": 1,
     "listgc": 6,
@@ -117,13 +117,13 @@
     "fb": 39,
     "mdf": 3,
     "tt": 21,
-    "addfile": 37,
+    "addfile": 35,
     "soundsticker": 3,
     "ssdebug": 4,
     "getmsg": 1,
     "volumeup": 2,
     "ping": 6,
-    "swgc": 14,
+    "swgc": 13,
     "backup": 5,
     "bratwar": 1,
     "cekhama": 3,
@@ -161,9 +161,9 @@
     "claude": 3,
     "quote": 1,
     "tourl": 2,
-    "menu2": 5,
+    "menu2": 4,
     "##": 1,
-    "cc": 15,
+    "cc": 14,
     "qris": 1,
     "sa": 19,
     "keluar": 4,
@@ -197,20 +197,19 @@
     "ytmp4": 1,
     "setallmenu": 6,
     "prem": 3,
-    "liston": 4,
-    "antidelete": 1
+    "liston": 2
   },
   "bot": {
     "status": "online",
-    "startedAt": "2026-12-04T05:39:12.953Z",
-    "lastSeenAt": "2026-12-04T06:31:29.169Z"
+    "startedAt": "2026-12-03T19:07:05.823Z",
+    "lastSeenAt": "2026-12-04T06:31:42.853Z"
   },
   "bots": [
     {
       "session": "session/bot1",
       "status": "online",
-      "number": "6285188******",
-      "username": "Start Bot (.jadibot 62××)"
+      "number": "6282156******",
+      "username": "hihuu"
     },
     {
       "session": "session/bot2",
