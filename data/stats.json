@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T06:48:30.753Z",
+  "updatedAt": "2026-12-04T06:48:42.411Z",
   "totals": {
-    "messages": 11491,
-    "incoming": 10891,
+    "messages": 11498,
+    "incoming": 10898,
     "outgoing": 600,
-    "commands": 1111
+    "commands": 1116
   },
   "days": {
     "2026-11-24": {
@@ -69,10 +69,10 @@
       "commands": 98
     },
     "2026-12-04": {
-      "messages": 885,
-      "incoming": 883,
+      "messages": 892,
+      "incoming": 890,
       "outgoing": 2,
-      "commands": 25
+      "commands": 30
     }
   },
   "commands": {
@@ -85,7 +85,7 @@
     "bansos": 9,
     "kick": 11,
     "hapus": 8,
-    "h": 11,
+    "h": 12,
     "script": 4,
     "iqc": 5,
     "jpm": 11,
@@ -96,7 +96,7 @@
     "pin2": 1,
     "pin": 1,
     "ig": 14,
-    "jadibot": 33,
+    "jadibot": 34,
     "antisticker": 1,
     "wm": 2,
     "pingg": 1,
@@ -197,20 +197,20 @@
     "ytmp4": 1,
     "setallmenu": 6,
     "prem": 3,
-    "liston": 4,
+    "liston": 7,
     "antidelete": 1
   },
   "bot": {
-    "status": "starting",
-    "startedAt": "2026-12-04T06:39:28.394Z",
-    "lastSeenAt": "2026-12-04T06:48:30.565Z"
+    "status": "online",
+    "startedAt": "2026-12-04T06:43:41.296Z",
+    "lastSeenAt": "2026-12-04T06:48:42.231Z"
   },
   "bots": [
     {
       "session": "session/bot1",
-      "status": "menunggu login",
-      "number": "Belum login",
-      "username": "Belum diketahui"
+      "status": "online",
+      "number": "6282156******",
+      "username": "hihuu"
     },
     {
       "session": "session/bot2",
@@ -220,10 +220,10 @@
     }
   ],
   "pairing": {
-    "status": "login berhasil",
-    "session": "session/bot1",
-    "number": "6281233******",
-    "codePreview": null,
-    "createdAt": "2026-12-02T07:43:02.640Z"
+    "status": "kode dibuat — cek chat owner",
+    "session": "session/bot2",
+    "number": "6285188******",
+    "codePreview": "MA••••••",
+    "createdAt": "2026-12-04T06:48:32.824Z"
   }
 }
