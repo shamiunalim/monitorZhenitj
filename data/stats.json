@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T13:00:32.053Z",
+  "updatedAt": "2026-12-04T13:00:32.050Z",
   "totals": {
-    "messages": 11799,
-    "incoming": 11188,
-    "outgoing": 611,
-    "commands": 1123
+    "messages": 11491,
+    "incoming": 10891,
+    "outgoing": 600,
+    "commands": 1111
   },
   "days": {
     "2026-11-24": {
@@ -69,16 +69,16 @@
       "commands": 98
     },
     "2026-12-04": {
-      "messages": 1193,
-      "incoming": 1180,
-      "outgoing": 13,
-      "commands": 37
+      "messages": 885,
+      "incoming": 883,
+      "outgoing": 2,
+      "commands": 25
     }
   },
   "commands": {
-    "s": 94,
+    "s": 91,
     "menu": 79,
-    "linkgc": 11,
+    "linkgc": 10,
     "pkh": 8,
     "close": 5,
     "open": 5,
@@ -98,7 +98,7 @@
     "ig": 14,
     "jadibot": 33,
     "antisticker": 1,
-    "wm": 3,
+    "wm": 2,
     "pingg": 1,
     "ping2": 4,
     "hill": 12,
@@ -116,7 +116,7 @@
     "blacklist": 6,
     "fb": 39,
     "mdf": 3,
-    "tt": 22,
+    "tt": 21,
     "addfile": 37,
     "soundsticker": 3,
     "ssdebug": 4,
@@ -138,7 +138,7 @@
     "gacha": 2,
     "lock": 2,
     "blockblast": 2,
-    "sc": 6,
+    "sc": 5,
     "req": 1,
     "ttaudio": 1,
     "ml": 8,
@@ -183,12 +183,12 @@
     "listrepo": 2,
     "gitcreaterepo": 1,
     "gitrepo": 1,
-    "sewa": 7,
+    "sewa": 5,
     "buysc": 1,
     "owner": 1,
     "setwelcome": 3,
     "getchid": 1,
-    "join": 3,
+    "join": 1,
     "ss": 1,
     "ssweb": 1,
     "bratanime": 1,
@@ -197,27 +197,33 @@
     "ytmp4": 1,
     "setallmenu": 6,
     "prem": 3,
-    "liston": 5,
+    "liston": 4,
     "antidelete": 1
   },
   "bot": {
-    "status": "online",
-    "startedAt": "2026-12-04T12:33:15.223Z",
-    "lastSeenAt": "2026-12-04T13:00:31.876Z"
+    "status": "starting",
+    "startedAt": "2026-12-04T06:39:28.394Z",
+    "lastSeenAt": "2026-12-04T13:00:31.839Z"
   },
   "bots": [
     {
       "session": "session/bot1",
-      "status": "online",
-      "number": "6285188******",
+      "status": "menunggu login",
+      "number": "Belum login",
+      "username": "Belum diketahui"
+    },
+    {
+      "session": "session/bot2",
+      "status": "menunggu login",
+      "number": "Belum login",
       "username": "Belum diketahui"
     }
   ],
   "pairing": {
     "status": "login berhasil",
     "session": "session/bot1",
-    "number": "6285188******",
+    "number": "6281233******",
     "codePreview": null,
-    "createdAt": "2026-12-04T12:33:33.062Z"
+    "createdAt": "2026-12-02T07:43:02.640Z"
   }
 }
