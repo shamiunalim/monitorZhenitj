@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T13:27:02.187Z",
+  "updatedAt": "2026-12-04T13:27:02.395Z",
   "totals": {
-    "messages": 11491,
-    "incoming": 10891,
-    "outgoing": 600,
-    "commands": 1111
+    "messages": 12000,
+    "incoming": 11388,
+    "outgoing": 612,
+    "commands": 1129
   },
   "days": {
     "2026-11-24": {
@@ -69,16 +69,16 @@
       "commands": 98
     },
     "2026-12-04": {
-      "messages": 885,
-      "incoming": 883,
-      "outgoing": 2,
-      "commands": 25
+      "messages": 1394,
+      "incoming": 1380,
+      "outgoing": 14,
+      "commands": 43
     }
   },
   "commands": {
-    "s": 91,
+    "s": 94,
     "menu": 79,
-    "linkgc": 10,
+    "linkgc": 11,
     "pkh": 8,
     "close": 5,
     "open": 5,
@@ -98,7 +98,7 @@
     "ig": 14,
     "jadibot": 33,
     "antisticker": 1,
-    "wm": 2,
+    "wm": 3,
     "pingg": 1,
     "ping2": 4,
     "hill": 12,
@@ -116,11 +116,11 @@
     "blacklist": 6,
     "fb": 39,
     "mdf": 3,
-    "tt": 21,
-    "addfile": 37,
+    "tt": 22,
+    "addfile": 38,
     "soundsticker": 3,
     "ssdebug": 4,
-    "getmsg": 1,
+    "getmsg": 2,
     "volumeup": 2,
     "ping": 6,
     "swgc": 14,
@@ -138,7 +138,7 @@
     "gacha": 2,
     "lock": 2,
     "blockblast": 2,
-    "sc": 5,
+    "sc": 7,
     "req": 1,
     "ttaudio": 1,
     "ml": 8,
@@ -183,12 +183,12 @@
     "listrepo": 2,
     "gitcreaterepo": 1,
     "gitrepo": 1,
-    "sewa": 5,
+    "sewa": 7,
     "buysc": 1,
-    "owner": 1,
+    "owner": 2,
     "setwelcome": 3,
     "getchid": 1,
-    "join": 1,
+    "join": 3,
     "ss": 1,
     "ssweb": 1,
     "bratanime": 1,
@@ -197,33 +197,29 @@
     "ytmp4": 1,
     "setallmenu": 6,
     "prem": 3,
-    "liston": 4,
-    "antidelete": 1
+    "liston": 5,
+    "antidelete": 1,
+    "addsewa": 1,
+    "sewainfo": 1
   },
   "bot": {
-    "status": "starting",
-    "startedAt": "2026-12-04T06:39:28.394Z",
-    "lastSeenAt": "2026-12-04T13:27:01.997Z"
+    "status": "online",
+    "startedAt": "2026-12-04T12:33:15.223Z",
+    "lastSeenAt": "2026-12-04T13:27:02.116Z"
   },
   "bots": [
     {
       "session": "session/bot1",
-      "status": "menunggu login",
-      "number": "Belum login",
-      "username": "Belum diketahui"
-    },
-    {
-      "session": "session/bot2",
-      "status": "menunggu login",
-      "number": "Belum login",
-      "username": "Belum diketahui"
+      "status": "online",
+      "number": "6285188******",
+      "username": "Start Bot (.jadibot 62××)"
     }
   ],
   "pairing": {
     "status": "login berhasil",
     "session": "session/bot1",
-    "number": "6281233******",
+    "number": "6285188******",
     "codePreview": null,
-    "createdAt": "2026-12-02T07:43:02.640Z"
+    "createdAt": "2026-12-04T12:33:33.062Z"
   }
 }
