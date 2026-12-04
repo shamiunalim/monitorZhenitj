@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T10:17:16.563Z",
+  "updatedAt": "2026-12-04T10:17:17.781Z",
   "totals": {
-    "messages": 11491,
-    "incoming": 10891,
-    "outgoing": 600,
-    "commands": 1111
+    "messages": 12648,
+    "incoming": 12046,
+    "outgoing": 602,
+    "commands": 1112
   },
   "days": {
     "2026-11-24": {
@@ -69,10 +69,10 @@
       "commands": 98
     },
     "2026-12-04": {
-      "messages": 885,
-      "incoming": 883,
-      "outgoing": 2,
-      "commands": 25
+      "messages": 2042,
+      "incoming": 2038,
+      "outgoing": 4,
+      "commands": 26
     }
   },
   "commands": {
@@ -90,7 +90,7 @@
     "iqc": 5,
     "jpm": 11,
     "kaga": 2,
-    "afk": 73,
+    "afk": 74,
     "brat": 287,
     "cs": 1,
     "pin2": 1,
@@ -201,19 +201,25 @@
     "antidelete": 1
   },
   "bot": {
-    "status": "starting",
-    "startedAt": "2026-12-04T06:39:28.394Z",
-    "lastSeenAt": "2026-12-04T10:17:16.201Z"
+    "status": "online",
+    "startedAt": "2026-12-04T07:57:42.166Z",
+    "lastSeenAt": "2026-12-04T10:17:17.569Z"
   },
   "bots": [
     {
       "session": "session/bot1",
-      "status": "menunggu login",
-      "number": "Belum login",
-      "username": "Belum diketahui"
+      "status": "online",
+      "number": "6282156******",
+      "username": "hihuu"
     },
     {
       "session": "session/bot2",
+      "status": "online",
+      "number": "6285188******",
+      "username": "Start Bot (.jadibot 62××)"
+    },
+    {
+      "session": "session/bot3",
       "status": "menunggu login",
       "number": "Belum login",
       "username": "Belum diketahui"
