@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T05:33:26.946Z",
+  "updatedAt": "2026-12-04T05:33:36.654Z",
   "totals": {
-    "messages": 10759,
-    "incoming": 10161,
-    "outgoing": 598,
-    "commands": 1094
+    "messages": 11523,
+    "incoming": 10917,
+    "outgoing": 606,
+    "commands": 1105
   },
   "days": {
     "2026-11-24": {
@@ -69,14 +69,14 @@
       "commands": 98
     },
     "2026-12-04": {
-      "messages": 153,
-      "incoming": 153,
-      "outgoing": 0,
-      "commands": 8
+      "messages": 917,
+      "incoming": 909,
+      "outgoing": 8,
+      "commands": 19
     }
   },
   "commands": {
-    "s": 89,
+    "s": 87,
     "menu": 77,
     "linkgc": 10,
     "pkh": 8,
@@ -117,7 +117,7 @@
     "fb": 39,
     "mdf": 3,
     "tt": 21,
-    "addfile": 35,
+    "addfile": 36,
     "soundsticker": 3,
     "ssdebug": 4,
     "getmsg": 1,
@@ -163,12 +163,12 @@
     "tourl": 2,
     "menu2": 4,
     "##": 1,
-    "cc": 14,
+    "cc": 12,
     "qris": 1,
     "sa": 19,
     "keluar": 4,
     "welcome": 6,
-    "del": 6,
+    "del": 5,
     "drum": 1,
     "nyerah": 1,
     "piano": 1,
@@ -190,26 +190,30 @@
     "getchid": 1,
     "join": 1,
     "ss": 1,
-    "ssweb": 1,
+    "ssweb": 2,
     "bratanime": 1,
     "animbrat": 1,
     "is": 1,
     "ytmp4": 1,
     "setallmenu": 6,
     "prem": 3,
-    "liston": 1
+    "punycode": 7,
+    "unpunycode": 1,
+    "idncheck": 3,
+    "punyinfo": 2,
+    "homograph": 2
   },
   "bot": {
     "status": "online",
-    "startedAt": "2026-12-03T19:07:05.823Z",
-    "lastSeenAt": "2026-12-04T05:33:26.740Z"
+    "startedAt": "2026-12-03T15:51:48.228Z",
+    "lastSeenAt": "2026-12-04T05:33:36.483Z"
   },
   "bots": [
     {
       "session": "session/bot1",
       "status": "online",
-      "number": "6282156******",
-      "username": "hihuu"
+      "number": "6285188******",
+      "username": "Start Bot (.jadibot 62××)"
     },
     {
       "session": "session/bot2",
