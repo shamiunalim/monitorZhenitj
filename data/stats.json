@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T02:19:21.409Z",
+  "updatedAt": "2026-12-04T02:19:23.713Z",
   "totals": {
-    "messages": 10971,
-    "incoming": 10365,
-    "outgoing": 606,
-    "commands": 1093
+    "messages": 10621,
+    "incoming": 10023,
+    "outgoing": 598,
+    "commands": 1088
   },
   "days": {
     "2026-11-24": {
@@ -69,14 +69,14 @@
       "commands": 98
     },
     "2026-12-04": {
-      "messages": 365,
-      "incoming": 357,
-      "outgoing": 8,
-      "commands": 7
+      "messages": 15,
+      "incoming": 15,
+      "outgoing": 0,
+      "commands": 2
     }
   },
   "commands": {
-    "s": 87,
+    "s": 88,
     "menu": 77,
     "linkgc": 10,
     "pkh": 8,
@@ -117,7 +117,7 @@
     "fb": 39,
     "mdf": 3,
     "tt": 21,
-    "addfile": 35,
+    "addfile": 34,
     "soundsticker": 3,
     "ssdebug": 4,
     "getmsg": 1,
@@ -163,7 +163,7 @@
     "tourl": 2,
     "menu2": 4,
     "##": 1,
-    "cc": 12,
+    "cc": 13,
     "qris": 1,
     "sa": 19,
     "keluar": 4,
@@ -196,22 +196,19 @@
     "is": 1,
     "ytmp4": 1,
     "setallmenu": 6,
-    "prem": 3,
-    "punycode": 3,
-    "unpunycode": 1,
-    "idncheck": 2
+    "prem": 3
   },
   "bot": {
     "status": "online",
-    "startedAt": "2026-12-03T15:51:48.228Z",
-    "lastSeenAt": "2026-12-04T02:19:21.334Z"
+    "startedAt": "2026-12-03T19:07:05.823Z",
+    "lastSeenAt": "2026-12-04T02:19:23.510Z"
   },
   "bots": [
     {
       "session": "session/bot1",
       "status": "online",
-      "number": "6285188******",
-      "username": "Start Bot (.jadibot 62××)"
+      "number": "6282156******",
+      "username": "hihuu"
     },
     {
       "session": "session/bot2",
