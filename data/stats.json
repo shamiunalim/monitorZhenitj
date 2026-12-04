@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T07:53:29.921Z",
+  "updatedAt": "2026-12-04T07:53:30.835Z",
   "totals": {
-    "messages": 11558,
-    "incoming": 10949,
-    "outgoing": 609,
-    "commands": 1118
+    "messages": 11491,
+    "incoming": 10891,
+    "outgoing": 600,
+    "commands": 1111
   },
   "days": {
     "2026-11-24": {
@@ -69,14 +69,14 @@
       "commands": 98
     },
     "2026-12-04": {
-      "messages": 952,
-      "incoming": 941,
-      "outgoing": 11,
-      "commands": 32
+      "messages": 885,
+      "incoming": 883,
+      "outgoing": 2,
+      "commands": 25
     }
   },
   "commands": {
-    "s": 95,
+    "s": 91,
     "menu": 79,
     "linkgc": 10,
     "pkh": 8,
@@ -96,7 +96,7 @@
     "pin2": 1,
     "pin": 1,
     "ig": 14,
-    "jadibot": 34,
+    "jadibot": 33,
     "antisticker": 1,
     "wm": 2,
     "pingg": 1,
@@ -117,7 +117,7 @@
     "fb": 39,
     "mdf": 3,
     "tt": 21,
-    "addfile": 38,
+    "addfile": 37,
     "soundsticker": 3,
     "ssdebug": 4,
     "getmsg": 1,
@@ -161,7 +161,7 @@
     "claude": 3,
     "quote": 1,
     "tourl": 2,
-    "menu2": 6,
+    "menu2": 5,
     "##": 1,
     "cc": 15,
     "qris": 1,
@@ -201,25 +201,19 @@
     "antidelete": 1
   },
   "bot": {
-    "status": "online",
-    "startedAt": "2026-12-04T07:33:43.341Z",
-    "lastSeenAt": "2026-12-04T07:53:29.714Z"
+    "status": "starting",
+    "startedAt": "2026-12-04T06:39:28.394Z",
+    "lastSeenAt": "2026-12-04T07:53:30.648Z"
   },
   "bots": [
     {
       "session": "session/bot1",
-      "status": "online",
-      "number": "6282156******",
-      "username": "hihuu"
-    },
-    {
-      "session": "session/bot2",
-      "status": "online",
-      "number": "6285188******",
+      "status": "menunggu login",
+      "number": "Belum login",
       "username": "Belum diketahui"
     },
     {
-      "session": "session/bot3",
+      "session": "session/bot2",
       "status": "menunggu login",
       "number": "Belum login",
       "username": "Belum diketahui"
@@ -227,9 +221,9 @@
   ],
   "pairing": {
     "status": "login berhasil",
-    "session": "session/bot2",
-    "number": "6285188******",
+    "session": "session/bot1",
+    "number": "6281233******",
     "codePreview": null,
-    "createdAt": "2026-12-04T07:43:01.226Z"
+    "createdAt": "2026-12-02T07:43:02.640Z"
   }
 }
