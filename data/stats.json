@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T02:13:16.380Z",
+  "updatedAt": "2026-12-05T02:13:28.867Z",
   "totals": {
-    "messages": 11579,
-    "incoming": 10979,
-    "outgoing": 600,
-    "commands": 1128
+    "messages": 11623,
+    "incoming": 11014,
+    "outgoing": 609,
+    "commands": 1135
   },
   "days": {
     "2026-11-24": {
@@ -73,10 +73,16 @@
       "incoming": 971,
       "outgoing": 2,
       "commands": 42
+    },
+    "2026-12-05": {
+      "messages": 44,
+      "incoming": 35,
+      "outgoing": 9,
+      "commands": 7
     }
   },
   "commands": {
-    "s": 92,
+    "s": 94,
     "menu": 88,
     "linkgc": 10,
     "pkh": 8,
@@ -96,7 +102,7 @@
     "pin2": 1,
     "pin": 1,
     "ig": 14,
-    "jadibot": 33,
+    "jadibot": 37,
     "antisticker": 1,
     "wm": 2,
     "pingg": 1,
@@ -160,7 +166,7 @@
     "fakeswwa": 2,
     "claude": 3,
     "quote": 1,
-    "tourl": 2,
+    "tourl": 3,
     "menu2": 5,
     "##": 1,
     "cc": 16,
@@ -201,23 +207,29 @@
     "antidelete": 1
   },
   "bot": {
-    "status": "starting",
-    "startedAt": "2026-12-04T15:16:12.299Z",
-    "lastSeenAt": "2026-12-05T02:13:16.029Z"
+    "status": "online",
+    "startedAt": "2026-12-05T02:05:27.588Z",
+    "lastSeenAt": "2026-12-05T02:13:28.530Z"
   },
   "bots": [
     {
       "session": "session/bot1",
-      "status": "menunggu login",
-      "number": "Belum login",
-      "username": "Belum diketahui"
+      "status": "online",
+      "number": "6285188******",
+      "username": "Start Bot (.jadibot 62××)"
+    },
+    {
+      "session": "session/bot2",
+      "status": "online",
+      "number": "6283174******",
+      "username": "kalo mau jadi bot silahkan, tapi kalo kena banned kita ga tanggung jawab"
     }
   ],
   "pairing": {
     "status": "login berhasil",
-    "session": "session/bot1",
-    "number": "6281233******",
+    "session": "session/bot2",
+    "number": "6283174******",
     "codePreview": null,
-    "createdAt": "2026-12-02T07:43:02.640Z"
+    "createdAt": "2026-12-05T02:12:17.131Z"
   }
 }
