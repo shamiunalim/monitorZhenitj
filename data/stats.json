@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T09:13:43.441Z",
+  "updatedAt": "2026-12-05T09:13:52.500Z",
   "totals": {
-    "messages": 11584,
+    "messages": 11579,
     "incoming": 10979,
-    "outgoing": 605,
+    "outgoing": 600,
     "commands": 1128
   },
   "days": {
@@ -73,12 +73,6 @@
       "incoming": 971,
       "outgoing": 2,
       "commands": 42
-    },
-    "2026-12-05": {
-      "messages": 5,
-      "incoming": 0,
-      "outgoing": 5,
-      "commands": 0
     }
   },
   "commands": {
@@ -207,23 +201,23 @@
     "antidelete": 1
   },
   "bot": {
-    "status": "online",
-    "startedAt": "2026-12-05T07:36:42.110Z",
-    "lastSeenAt": "2026-12-05T09:13:43.257Z"
+    "status": "starting",
+    "startedAt": "2026-12-04T15:16:12.299Z",
+    "lastSeenAt": "2026-12-05T09:13:52.205Z"
   },
   "bots": [
     {
       "session": "session/bot1",
-      "status": "online",
-      "number": "6285188******",
+      "status": "menunggu login",
+      "number": "Belum login",
       "username": "Belum diketahui"
     }
   ],
   "pairing": {
     "status": "login berhasil",
     "session": "session/bot1",
-    "number": "6285188******",
+    "number": "6281233******",
     "codePreview": null,
-    "createdAt": "2026-12-05T09:13:05.746Z"
+    "createdAt": "2026-12-02T07:43:02.640Z"
   }
 }
