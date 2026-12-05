@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T04:40:32.001Z",
+  "updatedAt": "2026-12-05T04:40:44.244Z",
   "totals": {
-    "messages": 11579,
-    "incoming": 10979,
+    "messages": 11633,
+    "incoming": 11033,
     "outgoing": 600,
-    "commands": 1128
+    "commands": 1140
   },
   "days": {
     "2026-11-24": {
@@ -73,11 +73,17 @@
       "incoming": 971,
       "outgoing": 2,
       "commands": 42
+    },
+    "2026-12-05": {
+      "messages": 54,
+      "incoming": 54,
+      "outgoing": 0,
+      "commands": 12
     }
   },
   "commands": {
-    "s": 92,
-    "menu": 88,
+    "s": 93,
+    "menu": 89,
     "linkgc": 10,
     "pkh": 8,
     "close": 5,
@@ -132,7 +138,7 @@
     "jodoh": 41,
     "tebak": 1,
     "tebaktebakan": 2,
-    "allmenu": 20,
+    "allmenu": 21,
     "caripacar": 3,
     "infopacar": 1,
     "gacha": 2,
@@ -167,12 +173,12 @@
     "qris": 1,
     "sa": 19,
     "keluar": 4,
-    "welcome": 6,
+    "welcome": 8,
     "del": 6,
     "drum": 1,
     "nyerah": 1,
     "piano": 1,
-    "getpp": 2,
+    "getpp": 3,
     "smeme": 4,
     "akira": 1,
     "cekcantik": 1,
@@ -186,7 +192,7 @@
     "sewa": 5,
     "buysc": 1,
     "owner": 1,
-    "setwelcome": 3,
+    "setwelcome": 5,
     "getchid": 1,
     "join": 1,
     "ss": 1,
@@ -198,16 +204,30 @@
     "setallmenu": 6,
     "prem": 3,
     "liston": 4,
-    "antidelete": 1
+    "antidelete": 1,
+    "add": 1,
+    "editfoto": 3
   },
   "bot": {
-    "status": "starting",
-    "startedAt": "2026-12-04T15:16:12.299Z",
-    "lastSeenAt": "2026-12-05T04:40:31.808Z"
+    "status": "online",
+    "startedAt": "2026-12-05T04:01:58.154Z",
+    "lastSeenAt": "2026-12-05T04:40:44.060Z"
   },
   "bots": [
     {
       "session": "session/bot1",
+      "status": "online",
+      "number": "6285188******",
+      "username": "Start Bot (.jadibot 62××)"
+    },
+    {
+      "session": "session/bot2",
+      "status": "online",
+      "number": "6283174******",
+      "username": "kalo mau jadi bot silahkan, tapi kalo kena banned kita ga tanggung jawab"
+    },
+    {
+      "session": "session/bot3",
       "status": "menunggu login",
       "number": "Belum login",
       "username": "Belum diketahui"
@@ -215,7 +235,7 @@
   ],
   "pairing": {
     "status": "login berhasil",
-    "session": "session/bot1",
+    "session": "session/bot2",
     "number": "6281233******",
     "codePreview": null,
     "createdAt": "2026-12-02T07:43:02.640Z"
