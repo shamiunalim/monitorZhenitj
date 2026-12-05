@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T02:59:13.833Z",
+  "updatedAt": "2026-12-05T02:59:16.494Z",
   "totals": {
-    "messages": 11682,
-    "incoming": 11073,
-    "outgoing": 609,
-    "commands": 1158
+    "messages": 11579,
+    "incoming": 10979,
+    "outgoing": 600,
+    "commands": 1128
   },
   "days": {
     "2026-11-24": {
@@ -73,17 +73,11 @@
       "incoming": 971,
       "outgoing": 2,
       "commands": 42
-    },
-    "2026-12-05": {
-      "messages": 103,
-      "incoming": 94,
-      "outgoing": 9,
-      "commands": 30
     }
   },
   "commands": {
-    "s": 95,
-    "menu": 89,
+    "s": 92,
+    "menu": 88,
     "linkgc": 10,
     "pkh": 8,
     "close": 5,
@@ -97,12 +91,12 @@
     "jpm": 11,
     "kaga": 2,
     "afk": 74,
-    "brat": 288,
+    "brat": 287,
     "cs": 1,
     "pin2": 1,
     "pin": 1,
     "ig": 14,
-    "jadibot": 37,
+    "jadibot": 33,
     "antisticker": 1,
     "wm": 2,
     "pingg": 1,
@@ -123,7 +117,7 @@
     "fb": 39,
     "mdf": 3,
     "tt": 21,
-    "addfile": 47,
+    "addfile": 42,
     "soundsticker": 3,
     "ssdebug": 4,
     "getmsg": 1,
@@ -166,7 +160,7 @@
     "fakeswwa": 2,
     "claude": 3,
     "quote": 1,
-    "tourl": 3,
+    "tourl": 2,
     "menu2": 5,
     "##": 1,
     "cc": 16,
@@ -203,34 +197,27 @@
     "ytmp4": 1,
     "setallmenu": 6,
     "prem": 3,
-    "liston": 5,
-    "antidelete": 1,
-    "editfoto": 14
+    "liston": 4,
+    "antidelete": 1
   },
   "bot": {
-    "status": "online",
-    "startedAt": "2026-12-05T02:05:27.588Z",
-    "lastSeenAt": "2026-12-05T02:59:13.667Z"
+    "status": "starting",
+    "startedAt": "2026-12-04T15:16:12.299Z",
+    "lastSeenAt": "2026-12-05T02:59:16.317Z"
   },
   "bots": [
     {
       "session": "session/bot1",
-      "status": "online",
-      "number": "6285188******",
-      "username": "Start Bot (.jadibot 62××)"
-    },
-    {
-      "session": "session/bot2",
-      "status": "online",
-      "number": "6283174******",
-      "username": "kalo mau jadi bot silahkan, tapi kalo kena banned kita ga tanggung jawab"
+      "status": "menunggu login",
+      "number": "Belum login",
+      "username": "Belum diketahui"
     }
   ],
   "pairing": {
     "status": "login berhasil",
     "session": "session/bot1",
-    "number": "6283174******",
+    "number": "6281233******",
     "codePreview": null,
-    "createdAt": "2026-12-05T02:12:17.131Z"
+    "createdAt": "2026-12-02T07:43:02.640Z"
   }
 }
