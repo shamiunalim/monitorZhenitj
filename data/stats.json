@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T07:07:18.232Z",
+  "updatedAt": "2026-12-05T07:07:24.585Z",
   "totals": {
-    "messages": 11579,
-    "incoming": 10979,
+    "messages": 11657,
+    "incoming": 11057,
     "outgoing": 600,
-    "commands": 1128
+    "commands": 1135
   },
   "days": {
     "2026-11-24": {
@@ -73,10 +73,16 @@
       "incoming": 971,
       "outgoing": 2,
       "commands": 42
+    },
+    "2026-12-05": {
+      "messages": 78,
+      "incoming": 78,
+      "outgoing": 0,
+      "commands": 7
     }
   },
   "commands": {
-    "s": 92,
+    "s": 95,
     "menu": 88,
     "linkgc": 10,
     "pkh": 8,
@@ -117,7 +123,7 @@
     "fb": 39,
     "mdf": 3,
     "tt": 21,
-    "addfile": 42,
+    "addfile": 43,
     "soundsticker": 3,
     "ssdebug": 4,
     "getmsg": 1,
@@ -168,7 +174,7 @@
     "sa": 19,
     "keluar": 4,
     "welcome": 6,
-    "del": 6,
+    "del": 8,
     "drum": 1,
     "nyerah": 1,
     "piano": 1,
@@ -198,12 +204,13 @@
     "setallmenu": 6,
     "prem": 3,
     "liston": 4,
-    "antidelete": 1
+    "antidelete": 1,
+    "rmenu": 1
   },
   "bot": {
-    "status": "starting",
-    "startedAt": "2026-12-04T15:16:12.299Z",
-    "lastSeenAt": "2026-12-05T07:07:18.046Z"
+    "status": "online",
+    "startedAt": "2026-12-05T06:22:23.178Z",
+    "lastSeenAt": "2026-12-05T07:07:24.287Z"
   },
   "bots": [
     {
@@ -211,11 +218,23 @@
       "status": "menunggu login",
       "number": "Belum login",
       "username": "Belum diketahui"
+    },
+    {
+      "session": "session/bot2",
+      "status": "online",
+      "number": "6283174******",
+      "username": "kalo mau jadi bot silahkan, tapi kalo kena banned kita ga tanggung jawab"
+    },
+    {
+      "session": "session/bot3",
+      "status": "menunggu login",
+      "number": "Belum login",
+      "username": "Belum diketahui"
     }
   ],
   "pairing": {
     "status": "login berhasil",
-    "session": "session/bot1",
+    "session": "session/bot2",
     "number": "6281233******",
     "codePreview": null,
     "createdAt": "2026-12-02T07:43:02.640Z"
