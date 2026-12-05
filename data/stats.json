@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T09:32:31.619Z",
+  "updatedAt": "2026-12-05T09:32:44.232Z",
   "totals": {
-    "messages": 11588,
-    "incoming": 10983,
+    "messages": 11607,
+    "incoming": 11002,
     "outgoing": 605,
-    "commands": 1129
+    "commands": 1131
   },
   "days": {
     "2026-11-24": {
@@ -75,10 +75,10 @@
       "commands": 42
     },
     "2026-12-05": {
-      "messages": 9,
-      "incoming": 4,
+      "messages": 28,
+      "incoming": 23,
       "outgoing": 5,
-      "commands": 1
+      "commands": 3
     }
   },
   "commands": {
@@ -123,7 +123,7 @@
     "fb": 39,
     "mdf": 3,
     "tt": 21,
-    "addfile": 42,
+    "addfile": 43,
     "soundsticker": 3,
     "ssdebug": 4,
     "getmsg": 1,
@@ -192,7 +192,7 @@
     "sewa": 5,
     "buysc": 1,
     "owner": 1,
-    "setwelcome": 3,
+    "setwelcome": 4,
     "getchid": 1,
     "join": 1,
     "ss": 1,
@@ -207,15 +207,15 @@
     "antidelete": 1
   },
   "bot": {
-    "status": "starting",
-    "startedAt": "2026-12-05T09:19:45.437Z",
-    "lastSeenAt": "2026-12-05T09:32:31.438Z"
+    "status": "online",
+    "startedAt": "2026-12-05T07:36:42.110Z",
+    "lastSeenAt": "2026-12-05T09:32:44.051Z"
   },
   "bots": [
     {
       "session": "session/bot1",
-      "status": "menunggu login",
-      "number": "Belum login",
+      "status": "online",
+      "number": "6285188******",
       "username": "Belum diketahui"
     }
   ],
