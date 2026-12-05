@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T05:30:47.562Z",
+  "updatedAt": "2026-12-05T05:31:02.426Z",
   "totals": {
-    "messages": 11579,
-    "incoming": 10979,
-    "outgoing": 600,
-    "commands": 1128
+    "messages": 11807,
+    "incoming": 11190,
+    "outgoing": 617,
+    "commands": 1156
   },
   "days": {
     "2026-11-24": {
@@ -73,11 +73,17 @@
       "incoming": 971,
       "outgoing": 2,
       "commands": 42
+    },
+    "2026-12-05": {
+      "messages": 228,
+      "incoming": 211,
+      "outgoing": 17,
+      "commands": 28
     }
   },
   "commands": {
-    "s": 92,
-    "menu": 88,
+    "s": 93,
+    "menu": 89,
     "linkgc": 10,
     "pkh": 8,
     "close": 5,
@@ -96,14 +102,14 @@
     "pin2": 1,
     "pin": 1,
     "ig": 14,
-    "jadibot": 33,
+    "jadibot": 34,
     "antisticker": 1,
     "wm": 2,
     "pingg": 1,
     "ping2": 4,
     "hill": 12,
     "creategc": 1,
-    "promote": 2,
+    "promote": 3,
     "claim": 1,
     "hd": 5,
     "ular-tangga": 2,
@@ -117,10 +123,10 @@
     "fb": 39,
     "mdf": 3,
     "tt": 21,
-    "addfile": 42,
+    "addfile": 44,
     "soundsticker": 3,
     "ssdebug": 4,
-    "getmsg": 1,
+    "getmsg": 2,
     "volumeup": 2,
     "ping": 6,
     "swgc": 14,
@@ -132,7 +138,7 @@
     "jodoh": 41,
     "tebak": 1,
     "tebaktebakan": 2,
-    "allmenu": 20,
+    "allmenu": 21,
     "caripacar": 3,
     "infopacar": 1,
     "gacha": 2,
@@ -167,12 +173,12 @@
     "qris": 1,
     "sa": 19,
     "keluar": 4,
-    "welcome": 6,
-    "del": 6,
+    "welcome": 15,
+    "del": 9,
     "drum": 1,
     "nyerah": 1,
     "piano": 1,
-    "getpp": 2,
+    "getpp": 3,
     "smeme": 4,
     "akira": 1,
     "cekcantik": 1,
@@ -183,10 +189,10 @@
     "listrepo": 2,
     "gitcreaterepo": 1,
     "gitrepo": 1,
-    "sewa": 5,
+    "sewa": 6,
     "buysc": 1,
     "owner": 1,
-    "setwelcome": 3,
+    "setwelcome": 5,
     "getchid": 1,
     "join": 1,
     "ss": 1,
@@ -198,16 +204,30 @@
     "setallmenu": 6,
     "prem": 3,
     "liston": 4,
-    "antidelete": 1
+    "antidelete": 1,
+    "add": 1,
+    "editfoto": 3
   },
   "bot": {
-    "status": "starting",
-    "startedAt": "2026-12-04T15:16:12.299Z",
-    "lastSeenAt": "2026-12-05T05:30:47.413Z"
+    "status": "online",
+    "startedAt": "2026-12-05T04:01:58.154Z",
+    "lastSeenAt": "2026-12-05T05:31:02.068Z"
   },
   "bots": [
     {
       "session": "session/bot1",
+      "status": "online",
+      "number": "6285188******",
+      "username": "Start Bot (.jadibot 62××)"
+    },
+    {
+      "session": "session/bot2",
+      "status": "online",
+      "number": "6283174******",
+      "username": "kalo mau jadi bot silahkan, tapi kalo kena banned kita ga tanggung jawab"
+    },
+    {
+      "session": "session/bot3",
       "status": "menunggu login",
       "number": "Belum login",
       "username": "Belum diketahui"
@@ -215,9 +235,9 @@
   ],
   "pairing": {
     "status": "login berhasil",
-    "session": "session/bot1",
-    "number": "6281233******",
+    "session": "session/bot2",
+    "number": "6281949******",
     "codePreview": null,
-    "createdAt": "2026-12-02T07:43:02.640Z"
+    "createdAt": "2026-12-05T05:06:15.954Z"
   }
 }
