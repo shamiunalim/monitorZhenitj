@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T00:42:52.677Z",
+  "updatedAt": "2026-12-05T00:43:00.961Z",
   "totals": {
-    "messages": 11633,
-    "incoming": 11033,
+    "messages": 11579,
+    "incoming": 10979,
     "outgoing": 600,
-    "commands": 1154
+    "commands": 1128
   },
   "days": {
     "2026-11-24": {
@@ -69,21 +69,15 @@
       "commands": 98
     },
     "2026-12-04": {
-      "messages": 982,
-      "incoming": 980,
+      "messages": 973,
+      "incoming": 971,
       "outgoing": 2,
       "commands": 42
-    },
-    "2026-12-05": {
-      "messages": 45,
-      "incoming": 45,
-      "outgoing": 0,
-      "commands": 26
     }
   },
   "commands": {
     "s": 92,
-    "menu": 101,
+    "menu": 88,
     "linkgc": 10,
     "pkh": 8,
     "close": 5,
@@ -97,14 +91,14 @@
     "jpm": 11,
     "kaga": 2,
     "afk": 74,
-    "brat": 290,
+    "brat": 287,
     "cs": 1,
     "pin2": 1,
     "pin": 1,
     "ig": 14,
     "jadibot": 33,
     "antisticker": 1,
-    "wm": 3,
+    "wm": 2,
     "pingg": 1,
     "ping2": 4,
     "hill": 12,
@@ -123,7 +117,7 @@
     "fb": 39,
     "mdf": 3,
     "tt": 21,
-    "addfile": 48,
+    "addfile": 42,
     "soundsticker": 3,
     "ssdebug": 4,
     "getmsg": 1,
@@ -148,7 +142,7 @@
     "req": 1,
     "ttaudio": 1,
     "ml": 8,
-    "bank": 7,
+    "bank": 6,
     "saldo": 2,
     "sikaya": 1,
     "tophutang": 1,
@@ -169,7 +163,7 @@
     "tourl": 2,
     "menu2": 5,
     "##": 1,
-    "cc": 18,
+    "cc": 16,
     "qris": 1,
     "sa": 19,
     "keluar": 4,
@@ -207,19 +201,13 @@
     "antidelete": 1
   },
   "bot": {
-    "status": "online",
-    "startedAt": "2026-12-04T14:22:42.830Z",
-    "lastSeenAt": "2026-12-05T00:42:52.324Z"
+    "status": "starting",
+    "startedAt": "2026-12-04T15:16:12.299Z",
+    "lastSeenAt": "2026-12-05T00:43:00.765Z"
   },
   "bots": [
     {
       "session": "session/bot1",
-      "status": "online",
-      "number": "6285188******",
-      "username": "Start Bot (.jadibot 62××)"
-    },
-    {
-      "session": "session/bot2",
       "status": "menunggu login",
       "number": "Belum login",
       "username": "Belum diketahui"
