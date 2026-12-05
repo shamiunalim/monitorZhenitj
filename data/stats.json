@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T09:22:16.607Z",
+  "updatedAt": "2026-12-05T09:22:28.452Z",
   "totals": {
-    "messages": 11588,
-    "incoming": 10983,
+    "messages": 11593,
+    "incoming": 10988,
     "outgoing": 605,
     "commands": 1129
   },
@@ -75,8 +75,8 @@
       "commands": 42
     },
     "2026-12-05": {
-      "messages": 9,
-      "incoming": 4,
+      "messages": 14,
+      "incoming": 9,
       "outgoing": 5,
       "commands": 1
     }
@@ -207,15 +207,15 @@
     "antidelete": 1
   },
   "bot": {
-    "status": "starting",
-    "startedAt": "2026-12-05T09:19:45.437Z",
-    "lastSeenAt": "2026-12-05T09:22:16.417Z"
+    "status": "online",
+    "startedAt": "2026-12-05T07:36:42.110Z",
+    "lastSeenAt": "2026-12-05T09:22:28.274Z"
   },
   "bots": [
     {
       "session": "session/bot1",
-      "status": "menunggu login",
-      "number": "Belum login",
+      "status": "online",
+      "number": "6285188******",
       "username": "Belum diketahui"
     }
   ],
