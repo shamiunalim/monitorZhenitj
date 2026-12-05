@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T05:51:32.800Z",
+  "updatedAt": "2026-12-05T05:51:36.754Z",
   "totals": {
-    "messages": 11579,
-    "incoming": 10979,
+    "messages": 11596,
+    "incoming": 10996,
     "outgoing": 600,
-    "commands": 1128
+    "commands": 1131
   },
   "days": {
     "2026-11-24": {
@@ -73,10 +73,16 @@
       "incoming": 971,
       "outgoing": 2,
       "commands": 42
+    },
+    "2026-12-05": {
+      "messages": 17,
+      "incoming": 17,
+      "outgoing": 0,
+      "commands": 3
     }
   },
   "commands": {
-    "s": 92,
+    "s": 93,
     "menu": 88,
     "linkgc": 10,
     "pkh": 8,
@@ -138,7 +144,7 @@
     "gacha": 2,
     "lock": 2,
     "blockblast": 2,
-    "sc": 5,
+    "sc": 6,
     "req": 1,
     "ttaudio": 1,
     "ml": 8,
@@ -168,7 +174,7 @@
     "sa": 19,
     "keluar": 4,
     "welcome": 6,
-    "del": 6,
+    "del": 7,
     "drum": 1,
     "nyerah": 1,
     "piano": 1,
@@ -201,13 +207,25 @@
     "antidelete": 1
   },
   "bot": {
-    "status": "starting",
-    "startedAt": "2026-12-04T15:16:12.299Z",
-    "lastSeenAt": "2026-12-05T05:51:32.612Z"
+    "status": "online",
+    "startedAt": "2026-12-05T05:49:35.653Z",
+    "lastSeenAt": "2026-12-05T05:51:36.586Z"
   },
   "bots": [
     {
       "session": "session/bot1",
+      "status": "online",
+      "number": "6285188******",
+      "username": "Start Bot (.jadibot 62××)"
+    },
+    {
+      "session": "session/bot2",
+      "status": "online",
+      "number": "6283174******",
+      "username": "kalo mau jadi bot silahkan, tapi kalo kena banned kita ga tanggung jawab"
+    },
+    {
+      "session": "session/bot3",
       "status": "menunggu login",
       "number": "Belum login",
       "username": "Belum diketahui"
@@ -215,7 +233,7 @@
   ],
   "pairing": {
     "status": "login berhasil",
-    "session": "session/bot1",
+    "session": "session/bot2",
     "number": "6281233******",
     "codePreview": null,
     "createdAt": "2026-12-02T07:43:02.640Z"
