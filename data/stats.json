@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T07:56:25.525Z",
+  "updatedAt": "2026-12-06T07:56:42.372Z",
   "totals": {
     "messages": 11588,
     "incoming": 10983,
@@ -209,9 +209,16 @@
   "bot": {
     "status": "online",
     "startedAt": "2026-12-06T07:56:25.235Z",
-    "lastSeenAt": "2026-12-06T07:56:25.235Z"
+    "lastSeenAt": "2026-12-06T07:56:41.806Z"
   },
-  "bots": [],
+  "bots": [
+    {
+      "session": "session/bot1",
+      "status": "online",
+      "number": "Belum login",
+      "username": "~"
+    }
+  ],
   "pairing": {
     "status": "login berhasil",
     "session": "session/bot1",
