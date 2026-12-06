@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T01:57:01.013Z",
+  "updatedAt": "2026-12-06T01:57:15.266Z",
   "totals": {
     "messages": 11588,
     "incoming": 10983,
@@ -207,16 +207,16 @@
     "antidelete": 1
   },
   "bot": {
-    "status": "starting",
-    "startedAt": "2026-12-06T01:47:14.621Z",
-    "lastSeenAt": "2026-12-06T01:57:00.848Z"
+    "status": "online",
+    "startedAt": "2026-12-06T01:40:57.748Z",
+    "lastSeenAt": "2026-12-06T01:57:15.071Z"
   },
   "bots": [
     {
       "session": "session/bot1",
-      "status": "menunggu login",
+      "status": "online",
       "number": "Belum login",
-      "username": "Belum diketahui"
+      "username": "~"
     }
   ],
   "pairing": {
