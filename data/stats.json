@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T09:25:31.183Z",
+  "updatedAt": "2026-12-08T09:25:46.162Z",
   "totals": {
-    "messages": 12174,
-    "incoming": 11557,
+    "messages": 12179,
+    "incoming": 11562,
     "outgoing": 617,
-    "commands": 1167
+    "commands": 1170
   },
   "days": {
     "2026-11-24": {
@@ -81,10 +81,10 @@
       "commands": 1
     },
     "2026-12-08": {
-      "messages": 586,
-      "incoming": 574,
+      "messages": 591,
+      "incoming": 579,
       "outgoing": 12,
-      "commands": 38
+      "commands": 41
     }
   },
   "commands": {
@@ -147,7 +147,7 @@
     "allmenu": 21,
     "caripacar": 3,
     "infopacar": 2,
-    "gacha": 4,
+    "gacha": 5,
     "lock": 2,
     "blockblast": 2,
     "sc": 6,
@@ -216,12 +216,14 @@
     "cekhitam": 3,
     "cekganteng": 1,
     "cekputih": 2,
-    "cektinggi": 2
+    "cektinggi": 2,
+    "tembak": 1,
+    "putus": 1
   },
   "bot": {
     "status": "online",
     "startedAt": "2026-12-08T08:01:29.563Z",
-    "lastSeenAt": "2026-12-08T09:25:30.950Z"
+    "lastSeenAt": "2026-12-08T09:25:45.950Z"
   },
   "bots": [
     {
