@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T11:58:01.223Z",
+  "updatedAt": "2026-12-08T11:58:16.238Z",
   "totals": {
-    "messages": 13528,
-    "incoming": 12901,
+    "messages": 13533,
+    "incoming": 12906,
     "outgoing": 627,
-    "commands": 1237
+    "commands": 1238
   },
   "days": {
     "2026-11-24": {
@@ -81,10 +81,10 @@
       "commands": 1
     },
     "2026-12-08": {
-      "messages": 1940,
-      "incoming": 1918,
+      "messages": 1945,
+      "incoming": 1923,
       "outgoing": 22,
-      "commands": 108
+      "commands": 109
     }
   },
   "commands": {
@@ -225,12 +225,13 @@
     "timeclose": 2,
     "timeopen": 2,
     "restart": 1,
-    "tomp3": 1
+    "tomp3": 1,
+    "toimg": 1
   },
   "bot": {
     "status": "online",
     "startedAt": "2026-12-08T11:49:59.700Z",
-    "lastSeenAt": "2026-12-08T11:58:01.038Z"
+    "lastSeenAt": "2026-12-08T11:58:16.039Z"
   },
   "bots": [
     {
