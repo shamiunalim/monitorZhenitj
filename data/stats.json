@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T15:39:29.970Z",
+  "updatedAt": "2026-12-08T15:39:44.793Z",
   "totals": {
-    "messages": 16420,
-    "incoming": 15790,
+    "messages": 16428,
+    "incoming": 15798,
     "outgoing": 630,
-    "commands": 1325
+    "commands": 1326
   },
   "days": {
     "2026-11-24": {
@@ -81,10 +81,10 @@
       "commands": 1
     },
     "2026-12-08": {
-      "messages": 4832,
-      "incoming": 4807,
+      "messages": 4840,
+      "incoming": 4815,
       "outgoing": 25,
-      "commands": 196
+      "commands": 197
     }
   },
   "commands": {
@@ -163,7 +163,7 @@
     "sticker": 3,
     "hp": 1,
     "tiktok": 1,
-    "bratvid": 7,
+    "bratvid": 8,
     "allschedule": 1,
     "scanqr": 4,
     "intro": 2,
@@ -235,7 +235,7 @@
   "bot": {
     "status": "online",
     "startedAt": "2026-12-08T11:59:07.380Z",
-    "lastSeenAt": "2026-12-08T15:39:29.524Z"
+    "lastSeenAt": "2026-12-08T15:39:44.524Z"
   },
   "bots": [
     {
