@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T13:57:49.633Z",
+  "updatedAt": "2026-12-09T13:58:04.628Z",
   "totals": {
-    "messages": 25864,
+    "messages": 25867,
     "incoming": 24269,
-    "outgoing": 1595,
+    "outgoing": 1598,
     "commands": 1715
   },
   "days": {
@@ -87,9 +87,9 @@
       "commands": 207
     },
     "2026-12-09": {
-      "messages": 9067,
+      "messages": 9070,
       "incoming": 8102,
-      "outgoing": 965,
+      "outgoing": 968,
       "commands": 379
     }
   },
@@ -249,23 +249,23 @@
     "rmbg": 1
   },
   "bot": {
-    "status": "starting",
+    "status": "online",
     "startedAt": "2026-12-09T13:57:17.988Z",
-    "lastSeenAt": "2026-12-09T13:57:49.431Z"
+    "lastSeenAt": "2026-12-09T13:58:04.430Z"
   },
   "bots": [
     {
       "session": "session/bot1",
-      "status": "menunggu login",
-      "number": "Belum login",
+      "status": "online",
+      "number": "6285188******",
       "username": "Belum diketahui"
     }
   ],
   "pairing": {
-    "status": "kode dibuat — cek chat owner",
+    "status": "login berhasil",
     "session": "session/bot1",
     "number": "6285188******",
-    "codePreview": "MA••••••",
+    "codePreview": null,
     "createdAt": "2026-12-09T13:57:26.834Z"
   }
 }
