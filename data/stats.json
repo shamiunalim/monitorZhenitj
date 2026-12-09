@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T13:56:38.930Z",
+  "updatedAt": "2026-12-09T13:56:53.936Z",
   "totals": {
     "messages": 25864,
     "incoming": 24269,
@@ -249,9 +249,9 @@
     "rmbg": 1
   },
   "bot": {
-    "status": "online",
+    "status": "starting",
     "startedAt": "2026-12-09T11:16:20.563Z",
-    "lastSeenAt": "2026-12-09T13:56:38.730Z"
+    "lastSeenAt": "2026-12-09T13:56:53.730Z"
   },
   "bots": [
     {
@@ -262,9 +262,9 @@
     },
     {
       "session": "session/bot2",
-      "status": "online",
-      "number": "6285188******",
-      "username": "Start Bot (.jadibot 62××)"
+      "status": "menunggu login",
+      "number": "Belum login",
+      "username": "Belum diketahui"
     },
     {
       "session": "session/bot3",
