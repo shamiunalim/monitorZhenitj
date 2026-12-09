@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T16:03:21.468Z",
+  "updatedAt": "2026-12-09T16:03:36.335Z",
   "totals": {
-    "messages": 26626,
-    "incoming": 24938,
-    "outgoing": 1688,
-    "commands": 1763
+    "messages": 26630,
+    "incoming": 24941,
+    "outgoing": 1689,
+    "commands": 1765
   },
   "days": {
     "2026-11-24": {
@@ -87,17 +87,17 @@
       "commands": 207
     },
     "2026-12-09": {
-      "messages": 9829,
-      "incoming": 8771,
-      "outgoing": 1058,
-      "commands": 427
+      "messages": 9833,
+      "incoming": 8774,
+      "outgoing": 1059,
+      "commands": 429
     }
   },
   "commands": {
     "s": 116,
     "menu": 125,
     "linkgc": 12,
-    "pkh": 12,
+    "pkh": 14,
     "close": 5,
     "open": 6,
     "bansos": 9,
@@ -251,7 +251,7 @@
   "bot": {
     "status": "online",
     "startedAt": "2026-12-09T14:19:17.691Z",
-    "lastSeenAt": "2026-12-09T16:03:21.113Z"
+    "lastSeenAt": "2026-12-09T16:03:36.114Z"
   },
   "bots": [
     {
