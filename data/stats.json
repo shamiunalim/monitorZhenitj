@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T11:30:37.444Z",
+  "updatedAt": "2026-12-09T11:30:52.498Z",
   "totals": {
-    "messages": 25006,
-    "incoming": 23532,
-    "outgoing": 1474,
-    "commands": 1698
+    "messages": 25010,
+    "incoming": 23535,
+    "outgoing": 1475,
+    "commands": 1699
   },
   "days": {
     "2026-11-24": {
@@ -87,10 +87,10 @@
       "commands": 207
     },
     "2026-12-09": {
-      "messages": 8209,
-      "incoming": 7365,
-      "outgoing": 844,
-      "commands": 362
+      "messages": 8213,
+      "incoming": 7368,
+      "outgoing": 845,
+      "commands": 363
     }
   },
   "commands": {
@@ -114,7 +114,7 @@
     "pin2": 1,
     "pin": 4,
     "ig": 15,
-    "jadibot": 49,
+    "jadibot": 50,
     "antisticker": 1,
     "wm": 5,
     "pingg": 1,
@@ -251,7 +251,7 @@
   "bot": {
     "status": "online",
     "startedAt": "2026-12-09T11:16:20.563Z",
-    "lastSeenAt": "2026-12-09T11:30:37.252Z"
+    "lastSeenAt": "2026-12-09T11:30:52.252Z"
   },
   "bots": [
     {
@@ -268,9 +268,9 @@
     },
     {
       "session": "session/bot3",
-      "status": "online",
-      "number": "6285148******",
-      "username": "~"
+      "status": "menunggu login",
+      "number": "Belum login",
+      "username": "Belum diketahui"
     }
   ],
   "pairing": {
@@ -278,6 +278,6 @@
     "session": "session/bot3",
     "number": "6285148******",
     "codePreview": "MA••••••",
-    "createdAt": "2026-12-09T11:28:53.663Z"
+    "createdAt": "2026-12-09T11:30:42.356Z"
   }
 }
