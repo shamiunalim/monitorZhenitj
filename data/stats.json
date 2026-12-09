@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T07:41:43.472Z",
+  "updatedAt": "2026-12-09T07:41:58.470Z",
   "totals": {
-    "messages": 21744,
-    "incoming": 20444,
+    "messages": 21748,
+    "incoming": 20448,
     "outgoing": 1300,
-    "commands": 1648
+    "commands": 1650
   },
   "days": {
     "2026-11-24": {
@@ -87,10 +87,10 @@
       "commands": 207
     },
     "2026-12-09": {
-      "messages": 4947,
-      "incoming": 4277,
+      "messages": 4951,
+      "incoming": 4281,
       "outgoing": 670,
-      "commands": 312
+      "commands": 314
     }
   },
   "commands": {
@@ -126,7 +126,7 @@
     "hd": 5,
     "ular-tangga": 3,
     "listbot": 10,
-    "game": 3,
+    "game": 4,
     "slot": 1,
     "listgc": 7,
     "brat2": 7,
@@ -244,12 +244,12 @@
     "hidetag": 2,
     "buy": 1,
     "shop": 2,
-    "anime": 1
+    "anime": 2
   },
   "bot": {
     "status": "online",
     "startedAt": "2026-12-09T02:43:14.994Z",
-    "lastSeenAt": "2026-12-09T07:41:43.259Z"
+    "lastSeenAt": "2026-12-09T07:41:58.259Z"
   },
   "bots": [
     {
