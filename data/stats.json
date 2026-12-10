@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T02:02:01.792Z",
+  "updatedAt": "2026-12-10T02:02:16.997Z",
   "totals": {
-    "messages": 28159,
-    "incoming": 26372,
+    "messages": 28162,
+    "incoming": 26375,
     "outgoing": 1787,
-    "commands": 1805
+    "commands": 1806
   },
   "days": {
     "2026-11-24": {
@@ -93,10 +93,10 @@
       "commands": 439
     },
     "2026-12-10": {
-      "messages": 911,
-      "incoming": 893,
+      "messages": 914,
+      "incoming": 896,
       "outgoing": 18,
-      "commands": 30
+      "commands": 31
     }
   },
   "commands": {
@@ -250,14 +250,14 @@
     "hidetag": 2,
     "buy": 1,
     "shop": 2,
-    "anime": 6,
+    "anime": 7,
     "media": 1,
     "rmbg": 1
   },
   "bot": {
     "status": "online",
     "startedAt": "2026-12-09T14:19:17.691Z",
-    "lastSeenAt": "2026-12-10T02:02:01.607Z"
+    "lastSeenAt": "2026-12-10T02:02:16.608Z"
   },
   "bots": [
     {
