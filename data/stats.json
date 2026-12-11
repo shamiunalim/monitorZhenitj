@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T05:48:28.763Z",
+  "updatedAt": "2026-12-11T05:48:43.766Z",
   "totals": {
     "messages": 35186,
     "incoming": 32664,
@@ -267,7 +267,7 @@
   "bot": {
     "status": "online",
     "startedAt": "2026-12-10T20:26:47.197Z",
-    "lastSeenAt": "2026-12-11T05:48:28.583Z"
+    "lastSeenAt": "2026-12-11T05:48:43.584Z"
   },
   "bots": [
     {
@@ -284,10 +284,10 @@
     }
   ],
   "pairing": {
-    "status": "kode dibuat — cek chat owner",
-    "session": "session/bot2",
+    "status": "login berhasil",
+    "session": "session/bot1",
     "number": "6281234******",
-    "codePreview": "MA••••••",
+    "codePreview": null,
     "createdAt": "2026-12-11T05:19:27.120Z"
   }
 }
