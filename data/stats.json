@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13T08:02:05.718Z",
+  "updatedAt": "2026-12-13T08:02:20.717Z",
   "totals": {
-    "messages": 38742,
-    "incoming": 36175,
+    "messages": 38743,
+    "incoming": 36176,
     "outgoing": 2567,
-    "commands": 2189
+    "commands": 2190
   },
   "days": {
     "2026-11-24": {
@@ -111,10 +111,10 @@
       "commands": 37
     },
     "2026-12-13": {
-      "messages": 979,
-      "incoming": 934,
+      "messages": 980,
+      "incoming": 935,
       "outgoing": 45,
-      "commands": 96
+      "commands": 97
     }
   },
   "commands": {
@@ -228,7 +228,7 @@
     "sewa": 9,
     "buysc": 1,
     "owner": 2,
-    "setwelcome": 5,
+    "setwelcome": 6,
     "getchid": 1,
     "join": 2,
     "ss": 1,
@@ -284,7 +284,7 @@
   "bot": {
     "status": "online",
     "startedAt": "2026-12-13T03:36:27.914Z",
-    "lastSeenAt": "2026-12-13T08:02:05.536Z"
+    "lastSeenAt": "2026-12-13T08:02:20.536Z"
   },
   "bots": [
     {
