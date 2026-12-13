@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13T10:59:51.892Z",
+  "updatedAt": "2026-12-13T11:00:06.898Z",
   "totals": {
-    "messages": 39316,
-    "incoming": 36747,
+    "messages": 39318,
+    "incoming": 36749,
     "outgoing": 2569,
-    "commands": 2207
+    "commands": 2208
   },
   "days": {
     "2026-11-24": {
@@ -111,10 +111,10 @@
       "commands": 37
     },
     "2026-12-13": {
-      "messages": 1553,
-      "incoming": 1506,
+      "messages": 1555,
+      "incoming": 1508,
       "outgoing": 47,
-      "commands": 114
+      "commands": 115
     }
   },
   "commands": {
@@ -170,7 +170,7 @@
     "bratwar": 1,
     "cekhama": 5,
     "sulap": 6,
-    "ewe": 5,
+    "ewe": 6,
     "jodoh": 98,
     "tebak": 1,
     "tebaktebakan": 2,
@@ -284,7 +284,7 @@
   "bot": {
     "status": "online",
     "startedAt": "2026-12-13T03:36:27.914Z",
-    "lastSeenAt": "2026-12-13T10:59:51.717Z"
+    "lastSeenAt": "2026-12-13T11:00:06.717Z"
   },
   "bots": [
     {
