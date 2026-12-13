@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13T06:04:46.833Z",
+  "updatedAt": "2026-12-13T06:05:01.928Z",
   "totals": {
-    "messages": 38131,
-    "incoming": 35609,
+    "messages": 38132,
+    "incoming": 35610,
     "outgoing": 2522,
-    "commands": 2141
+    "commands": 2142
   },
   "days": {
     "2026-11-24": {
@@ -111,10 +111,10 @@
       "commands": 37
     },
     "2026-12-13": {
-      "messages": 368,
-      "incoming": 368,
+      "messages": 369,
+      "incoming": 369,
       "outgoing": 0,
-      "commands": 48
+      "commands": 49
     }
   },
   "commands": {
@@ -138,7 +138,7 @@
     "pin2": 1,
     "pin": 4,
     "ig": 16,
-    "jadibot": 71,
+    "jadibot": 72,
     "antisticker": 1,
     "wm": 5,
     "pingg": 1,
@@ -284,7 +284,7 @@
   "bot": {
     "status": "online",
     "startedAt": "2026-12-13T03:36:27.914Z",
-    "lastSeenAt": "2026-12-13T06:04:46.662Z"
+    "lastSeenAt": "2026-12-13T06:05:01.661Z"
   },
   "bots": [
     {
@@ -301,10 +301,10 @@
     }
   ],
   "pairing": {
-    "status": "login berhasil",
-    "session": "session/bot1",
-    "number": "6281234******",
-    "codePreview": null,
-    "createdAt": "2026-12-11T06:20:27.901Z"
+    "status": "kode dibuat — cek chat owner",
+    "session": "session/bot2",
+    "number": "6285758******",
+    "codePreview": "MA••••••",
+    "createdAt": "2026-12-13T06:04:57.184Z"
   }
 }
