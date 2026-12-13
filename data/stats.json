@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13T11:01:07.815Z",
+  "updatedAt": "2026-12-13T11:01:22.827Z",
   "totals": {
-    "messages": 39326,
-    "incoming": 36757,
+    "messages": 39328,
+    "incoming": 36759,
     "outgoing": 2569,
-    "commands": 2209
+    "commands": 2210
   },
   "days": {
     "2026-11-24": {
@@ -111,10 +111,10 @@
       "commands": 37
     },
     "2026-12-13": {
-      "messages": 1563,
-      "incoming": 1516,
+      "messages": 1565,
+      "incoming": 1518,
       "outgoing": 47,
-      "commands": 116
+      "commands": 117
     }
   },
   "commands": {
@@ -220,7 +220,7 @@
     "cekcantik": 2,
     "cekgemuk": 2,
     "cektolol": 2,
-    "moveon": 2,
+    "moveon": 3,
     "gitaddzip": 3,
     "listrepo": 2,
     "gitcreaterepo": 1,
@@ -284,7 +284,7 @@
   "bot": {
     "status": "online",
     "startedAt": "2026-12-13T03:36:27.914Z",
-    "lastSeenAt": "2026-12-13T11:01:07.626Z"
+    "lastSeenAt": "2026-12-13T11:01:22.626Z"
   },
   "bots": [
     {
