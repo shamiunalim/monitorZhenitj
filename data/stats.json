@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13T10:58:51.890Z",
+  "updatedAt": "2026-12-13T10:59:06.905Z",
   "totals": {
-    "messages": 39299,
-    "incoming": 36730,
+    "messages": 39304,
+    "incoming": 36735,
     "outgoing": 2569,
-    "commands": 2206
+    "commands": 2207
   },
   "days": {
     "2026-11-24": {
@@ -111,10 +111,10 @@
       "commands": 37
     },
     "2026-12-13": {
-      "messages": 1536,
-      "incoming": 1489,
+      "messages": 1541,
+      "incoming": 1494,
       "outgoing": 47,
-      "commands": 113
+      "commands": 114
     }
   },
   "commands": {
@@ -276,7 +276,7 @@
     "tagall": 2,
     "rvo": 1,
     "balapan": 2,
-    "wasted": 1,
+    "wasted": 2,
     "fakecall": 1,
     "play2": 11,
     "ytmp3": 2
@@ -284,7 +284,7 @@
   "bot": {
     "status": "online",
     "startedAt": "2026-12-13T03:36:27.914Z",
-    "lastSeenAt": "2026-12-13T10:58:51.715Z"
+    "lastSeenAt": "2026-12-13T10:59:06.758Z"
   },
   "bots": [
     {
