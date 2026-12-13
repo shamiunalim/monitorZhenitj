@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13T19:20:10.113Z",
+  "updatedAt": "2026-12-13T19:20:24.794Z",
   "totals": {
-    "messages": 41076,
-    "incoming": 38464,
+    "messages": 41078,
+    "incoming": 38466,
     "outgoing": 2612,
-    "commands": 2241
+    "commands": 2243
   },
   "days": {
     "2026-11-24": {
@@ -117,10 +117,10 @@
       "commands": 148
     },
     "2026-12-14": {
-      "messages": 2,
-      "incoming": 2,
+      "messages": 4,
+      "incoming": 4,
       "outgoing": 0,
-      "commands": 0
+      "commands": 2
     }
   },
   "commands": {
@@ -162,7 +162,7 @@
     "brat2": 19,
     "status": 1,
     "blacklist": 9,
-    "fb": 87,
+    "fb": 89,
     "mdf": 3,
     "tt": 25,
     "addfile": 56,
@@ -292,7 +292,7 @@
   "bot": {
     "status": "online",
     "startedAt": "2026-12-13T03:36:27.914Z",
-    "lastSeenAt": "2026-12-13T19:20:09.615Z"
+    "lastSeenAt": "2026-12-13T19:20:24.616Z"
   },
   "bots": [
     {
