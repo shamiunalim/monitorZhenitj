@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T09:41:34.595Z",
+  "updatedAt": "2026-12-29T09:41:50.614Z",
   "totals": {
-    "messages": 44421,
-    "incoming": 41809,
+    "messages": 44422,
+    "incoming": 41810,
     "outgoing": 2612,
     "commands": 2334
   },
@@ -135,8 +135,8 @@
       "commands": 17
     },
     "2026-12-29": {
-      "messages": 1565,
-      "incoming": 1565,
+      "messages": 1566,
+      "incoming": 1566,
       "outgoing": 0,
       "commands": 0
     }
@@ -313,9 +313,22 @@
   "bot": {
     "status": "online",
     "startedAt": "2026-12-29T09:41:34.367Z",
-    "lastSeenAt": "2026-12-29T09:41:34.367Z"
+    "lastSeenAt": "2026-12-29T09:41:50.417Z"
   },
-  "bots": [],
+  "bots": [
+    {
+      "session": "session/bot1",
+      "status": "online",
+      "number": "6285188******",
+      "username": "Start Bot (.jadibot 62××)"
+    },
+    {
+      "session": "session/bot2",
+      "status": "menunggu login",
+      "number": "Belum login",
+      "username": "Belum diketahui"
+    }
+  ],
   "pairing": {
     "status": "login berhasil",
     "session": "session/bot1",
